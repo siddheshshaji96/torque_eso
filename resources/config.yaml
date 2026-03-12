@@ -1,0 +1,17 @@
+login_url: "https://login.emarsys.net/bootstrap.php?r=customer/Login"
+base_url: "https://suite65.emarsys.net"
+campaign_page_url: "/bootstrap.php?r=contentBlocks/campaign&session_id={0}&id={1}#/blocks"
+timeouts:
+  "refresh_wait": 10
+data_source: "resources/combined_with_ids53_NEW.csv"
+locale_mapper: "resources/locales.json"
+retry_attempts: 100
+headless: False
+db_source: "db/events.db"
+default_language_profile: "SAP AI Managed Profile"
+debug: false
+csv_delimiter: ","
+csv_mapping_file: "resources/mapping.json"
+provider: "playwright" # or "api"
+overwrite_existing_translations: true
+sso_enabled: true

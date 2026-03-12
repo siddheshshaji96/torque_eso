@@ -1,0 +1,52 @@
+# ===============================
+# STAGE 1 — Build frontend
+# ===============================
+# Frontend stage (Node, dev only)
+# Frontend stage (Node, dev only)
+FROM node:20-slim AS frontend-builder
+
+WORKDIR /ui
+
+# Install frontend dependencies
+COPY ui/package*.json ./
+RUN npm ci --silent
+
+# Copy UI source
+COPY ui/ .
+
+# Expose Vite dev server port
+EXPOSE 5173
+
+
+
+# ===============================
+# STAGE 2 — Python backend + static files
+# ===============================
+FROM python:3.11-slim AS backend
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PATH="/app/venv/bin:$PATH"
+
+WORKDIR /app
+
+# Install OS dependencies
+RUN apt-get update && apt-get install -y \
+    curl wget gnupg vim \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create virtualenv
+RUN python -m venv /app/venv
+
+# Copy and install Python dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Install Playwright browsers (if you truly need them)
+RUN playwright install --with-deps
+
+# Copy backend code
+COPY . .
+
+# Start backend (change to your actual start command)
+CMD ["bash"]

@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  /* safe: uses the value from tailwind.config and avoids @apply issues */
+  body {
+    font-family: theme('fontFamily.bmw');
+  }
+}

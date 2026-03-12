@@ -1,0 +1,160 @@
+{
+    "email_basics": {
+        "subject": "Make your final payment and meet your MINI.",
+        "fromemail": "noreply@integration.message.mini.com",
+        "fromname": "{% if event.event.ietf_language_tag == 'bg-BG' %}MINI България{% elseif event.event.ietf_language_tag == 'cs-CZ' %}MINI Česká{% elseif event.event.ietf_language_tag == 'da-DK' %}MINI Danmark{% elseif event.event.ietf_language_tag == 'de-AT' %}MINI Österreich{% elseif event.event.ietf_language_tag == 'de-CH' %}MINI Schweiz{% elseif event.event.ietf_language_tag == 'de-DE' %}MINI Deutschland{% elseif event.event.ietf_language_tag == 'en-GB' %}MINI UK{% elseif event.event.ietf_language_tag == 'en-IE' %}MINI Ireland{% elseif event.event.ietf_language_tag == 'en-US' %}MINI Master{% elseif event.event.ietf_language_tag == 'es-ES' %}MINI España{% elseif event.event.ietf_language_tag == 'fi-FI' %}MINI Suomi{% elseif event.event.ietf_language_tag == 'fr-BE' %}MINI Belgium{% elseif event.event.ietf_language_tag == 'fr-CH' %}MINI Schweiz{% elseif event.event.ietf_language_tag == 'fr-FR' %}MINI France{% elseif event.event.ietf_language_tag == 'fr-LU' %}MINI Belgium{% elseif event.event.ietf_language_tag == 'hu-HU' %}MINI Magyarország{% elseif event.event.ietf_language_tag == 'it-CH' %}MINI Schweiz{% elseif event.event.ietf_language_tag == 'it-IT' %}MINI Italia{% elseif event.event.ietf_language_tag == 'nl-BE' %}MINI Belgium{% elseif event.event.ietf_language_tag == 'nl-NL' %}MINI Nederland{% elseif event.event.ietf_language_tag == 'no-NO' %}MINI Norge{% elseif event.event.ietf_language_tag == 'pl-PL' %}MINI Polska{% elseif event.event.ietf_language_tag == 'pt-PT' %}MINI Portugal{% elseif event.event.ietf_language_tag == 'ro-RO' %}MINI România{% elseif event.event.ietf_language_tag == 'sk-SK' %}MINI Slovensko{% elseif event.event.ietf_language_tag == 'sl-SI' %}MINI Slovenija{% elseif event.event.ietf_language_tag == 'sv-SE' %}MINI Sverige{% else %}MINI{% endif %}",
+        "preheader": "Your outstanding payment request."
+    },
+    "blocks": [
+        {
+            "template": "591ac93fc10f6e4218000002",
+            "content": {},
+            "hide_on_mobile": false,
+            "optionals": {},
+            "meta": {},
+            "variables": {},
+            "_id": "61c447272b09a1cced000001"
+        },
+        {
+            "template": "68909f2006f2de22d8000002",
+            "content": {
+                "imageA_1": {
+                    "link": {
+                        "title": "MINI_logo_image_MS",
+                        "href": "https://www.mini.de/de_DE/home.html",
+                        "ems:deeplink": "false"
+                    },
+                    "attributes": {
+                        "width": "100",
+                        "height": null,
+                        "style": "display: block; width: 100px;",
+                        "src": "{variables.imgpath}logo.png",
+                        "alt": "MINI_logo_image",
+                        "altSrc": ""
+                    },
+                    "hide_on_mobile": false
+                }
+            },
+            "hide_on_mobile": false,
+            "optionals": {
+                "Spacing Top": {
+                    "enabled": true
+                },
+                "Spacing": {
+                    "enabled": true
+                }
+            },
+            "meta": {},
+            "variables": {},
+            "_id": "694eaa2741b86e5461000004"
+        },
+        {
+            "template": "67f4c1b0fc724bb388000001",
+            "content": {
+                "textA_1": {
+                    "value": "YOUR OUTSTANDING PAYMENT."
+                }
+            },
+            "hide_on_mobile": false,
+            "optionals": {
+                "Spacing": {
+                    "enabled": true
+                },
+                "Line": {
+                    "enabled": false
+                }
+            },
+            "meta": {},
+            "variables": {},
+            "_id": "6953a7237d413f71fe000004"
+        },
+        {
+            "template": "68f73c7849a1da39a3000001",
+            "content": {},
+            "hide_on_mobile": false,
+            "optionals": {
+                "Spacing": {
+                    "enabled": true
+                },
+                "Line": {
+                    "enabled": true
+                }
+            },
+            "meta": {},
+            "variables": {},
+            "_id": "6953a7407d413f71fe000005"
+        },
+        {
+            "template": "5ca2047960b3db05e3000003",
+            "content": {
+                "textA_1": {
+                    "value": "You’re one step closer to the legendary go-kart feeling as your MINI is almost ready to be picked up. Complete your outstanding payment now so that we can proceed with the relevant handover arrangements. Log in to your personal customer portal with your MINI ID to view your payment request. Many thanks.<br><br>Your MINI Team"
+                },
+                "urlA_1": {
+                    "attributes": {
+                        "href": "{{event.links.OCP.personalized_payment_doc.cta}}",
+                        "title": "To_customer_portal_button_MS",
+                        "ems:deeplink": "false"
+                    }
+                },
+                "link_textA_1": {
+                    "value": "TO CUSTOMER PORTAL"
+                }
+            },
+            "hide_on_mobile": false,
+            "optionals": {
+                "Spacing": {
+                    "enabled": true
+                },
+                "Bodycopy": {
+                    "enabled": true
+                },
+                "Spacing below Bodycopy": {
+                    "enabled": true
+                },
+                "CTA ALL": {
+                    "enabled": true
+                },
+                "CTA 1": {
+                    "enabled": true
+                },
+                "Spacing between CTAs": {
+                    "enabled": false
+                },
+                "CTA 2": {
+                    "enabled": false
+                }
+            },
+            "meta": {},
+            "variables": {},
+            "_id": "6953a76e7d413f71fe000006"
+        },
+        {
+            "template": "691dc9fdb3e3f5a70c000001",
+            "content": {},
+            "hide_on_mobile": false,
+            "optionals": {},
+            "meta": {},
+            "variables": {},
+            "_id": "694eab2b41b86e5461000005"
+        },
+        {
+            "template": "690c758e6a242fd76a000001",
+            "content": {},
+            "hide_on_mobile": false,
+            "optionals": {
+                "Spacing Bottom": {
+                    "enabled": true
+                },
+                "Spacing below Links Total": {
+                    "enabled": true
+                }
+            },
+            "meta": {},
+            "variables": {},
+            "_id": "694eac1a41b86e5461000006"
+        }
+    ],
+    "variables": {},
+    "updated_at": "2026-03-06T11:42:51.846Z"
+}

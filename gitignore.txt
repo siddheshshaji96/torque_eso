@@ -1,0 +1,29 @@
+.github
+
+# Ignore environment variables file
+.env
+
+# Ignore logs folder
+logs/
+
+# VS Code specific
+.vscode/
+
+# Node.js dependencies (if applicable)
+node_modules/
+ui/node_modules/
+
+# Python virtual environment (if applicable)
+venv/
+__pycache__/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+uploads/
+
+email_templates.json
+
+db/
+

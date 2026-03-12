@@ -1,0 +1,12 @@
+{
+  "master": {
+        "master template": "master_template"
+    },
+  "locales": {
+        "Preheader": "preheader",
+        "Subject Line": "subject",
+        "delivery_id": "delivery_id",
+        "From Name": "sender",
+        "language": "locale_code"
+    }
+}

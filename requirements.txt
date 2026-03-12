@@ -1,0 +1,7 @@
+playwright>=1.48.0
+python-dotenv>=1.0.1
+fastapi~=0.119.1
+uvicorn[standard] 
+python-multipart
+pydantic~=2.12.3
+pydantic-settings~=2.3.2

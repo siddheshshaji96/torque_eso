@@ -1,0 +1,1336 @@
+2026-02-12 19:39:57,217 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:39:57,219 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmplgl10tir.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:39:58,532 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:39:58,533 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmplgl10tir.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:39:58,533 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmplgl10tir.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-IE', 'en-GB'}
+2026-02-12 19:39:58,534 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:39:58,534 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:39:58,534 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:40:02,556 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:42:54,670 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:42:54,671 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpju2r7mnp.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:42:54,863 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:42:54,864 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpju2r7mnp.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:42:54,864 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpju2r7mnp.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-US', 'en-IE'}
+2026-02-12 19:42:54,865 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:42:54,865 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:42:54,865 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:42:56,837 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:43:00,403 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 19:43:32,428 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:43:32,429 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 19:43:44,623 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 19:43:49,854 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 19:43:49,940 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 19:43:53,179 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Error: strict mode violation: locator("tr:has(td:has-text('TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'))").first.get_by_label("Edit") resolved to 2 elements:
+    1) <button type="button" aria-description="" aria-label="Edit Translations" class="e-datagrid__item_action  e-btn e-btn-onlyicon e-btn-borderless e-inputgroup__item">…</button> aka get_by_role("row", name="TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM In design Triggered On Interactions").get_by_label("Edit Translations")
+    2) <a target="" aria-label="Edit" aria-description="" href="campaignmanager.php?session_id=5729DH2tLmvQ45779054&action=content&camp_id=3551" class="e-datagrid__item_action  e-btn e-btn-onlyicon e-btn-borderless e-inputgroup__item">…</a> aka get_by_role("row", name="TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM In design Triggered On Interactions").get_by_label("Edit", exact=True)
+
+Call log:
+  - waiting for locator("tr:has(td:has-text('TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'))").first.get_by_label("Edit")
+
+2026-02-12 19:43:53,572 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 19:47:09,296 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:47:09,296 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmppfao44pk.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:47:09,494 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:47:09,495 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmppfao44pk.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:47:09,495 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmppfao44pk.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-IE', 'en-GB'}
+2026-02-12 19:47:09,496 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:47:09,496 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:47:09,496 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:47:11,955 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:47:15,531 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 19:47:47,553 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:47:47,553 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 19:47:51,446 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 19:47:51,448 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Target page, context or browser has been closed
+2026-02-12 19:47:51,463 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 19:48:11,469 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:48:11,470 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpa1_5yl3g.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:48:11,673 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:48:11,674 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpa1_5yl3g.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:48:11,674 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpa1_5yl3g.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-US', 'en-IE'}
+2026-02-12 19:48:11,675 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:48:11,675 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:48:11,675 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:48:13,497 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:48:16,869 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 19:48:48,892 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:48:48,892 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 19:48:51,923 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 19:48:51,948 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 19:48:54,957 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 19:48:58,443 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 19:49:06,163 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Error: strict mode violation: locator("tr:has(td:has-text('TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'))").first.get_by_label("Edit") resolved to 2 elements:
+    1) <button type="button" aria-description="" aria-label="Edit Translations" class="e-datagrid__item_action  e-btn e-btn-onlyicon e-btn-borderless e-inputgroup__item">…</button> aka get_by_role("button", name="Edit Translations")
+    2) <a target="" aria-label="Edit" aria-description="" href="campaignmanager.php?session_id=5c37PPi5scC799390634&action=content&camp_id=3551" class="e-datagrid__item_action  e-btn e-btn-onlyicon e-btn-borderless e-inputgroup__item">…</a> aka get_by_role("link", name="Edit")
+
+Call log:
+  - waiting for locator("tr:has(td:has-text('TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'))").first.get_by_label("Edit")
+
+2026-02-12 19:49:06,307 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 19:52:21,681 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:52:21,682 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpl8_xq3qr.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:52:21,881 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:52:21,882 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpl8_xq3qr.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:52:21,883 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpl8_xq3qr.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-IE', 'en-GB', 'en-US'}
+2026-02-12 19:52:21,883 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:52:21,883 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:52:21,883 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:52:24,314 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:53:10,208 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:53:10,209 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpk8q6pask.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:53:10,374 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:53:10,375 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpk8q6pask.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:53:10,375 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpk8q6pask.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-GB', 'en-IE'}
+2026-02-12 19:53:10,375 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:53:10,375 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:53:10,375 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:53:12,104 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:54:31,350 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:54:31,350 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpw471_yg7.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:54:31,529 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:54:31,530 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpw471_yg7.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:54:31,530 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpw471_yg7.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-IE', 'en-US', 'en-GB'}
+2026-02-12 19:54:31,531 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:54:31,531 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:54:31,531 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:54:33,929 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:54:37,738 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 19:56:03,566 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:56:03,566 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 19:56:06,175 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 19:56:06,181 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Target page, context or browser has been closed
+2026-02-12 19:56:06,191 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 19:56:16,775 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:56:16,776 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpvcq5lxg4.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:56:17,003 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:56:17,004 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpvcq5lxg4.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:56:17,004 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpvcq5lxg4.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-US', 'en-IE'}
+2026-02-12 19:56:17,005 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:56:17,005 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:56:17,005 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:56:18,914 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:56:22,576 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 19:56:42,590 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:56:42,590 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 19:56:42,597 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 19:56:42,599 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Target page, context or browser has been closed
+2026-02-12 19:56:42,602 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 19:57:00,870 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:57:00,871 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpo2kf1pvq.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:57:01,030 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:57:01,031 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpo2kf1pvq.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:57:01,031 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmpo2kf1pvq.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-IE', 'en-US'}
+2026-02-12 19:57:01,031 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 19:57:01,031 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 19:57:01,031 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 19:57:02,863 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 19:57:06,687 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 19:58:32,207 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 19:58:32,208 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 19:58:44,222 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 19:59:08,271 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_role("button", name="Channels")
+
+2026-02-12 19:59:08,276 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 20:01:28,531 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:01:28,532 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmprawumylg.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 20:01:28,733 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:01:28,734 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmprawumylg.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:01:28,735 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmprawumylg.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-IE', 'en-US'}
+2026-02-12 20:01:28,735 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 20:01:28,735 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:01:28,735 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 20:01:31,153 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 20:01:34,766 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 20:02:11,036 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 20:02:11,036 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 20:02:14,069 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:02:14,096 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:02:17,104 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 20:02:20,535 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:02:34,728 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:02:37,909 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:02:37,919 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-02-12 20:02:37,919 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-12 20:02:37,979 - utils.playwright_provider - ERROR - ❌ An error occurred: Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+2026-02-12 20:02:38,241 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-12 20:05:27,078 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:05:27,079 - service - INFO - Running command: /Users/siddheshshaji/Desktop/automatization - feature nextgen_torque_om_automation/venv/bin/python3.13 main.py --csv_file /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmply685ph6.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 20:05:27,276 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:05:27,277 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmply685ph6.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:05:27,277 - services.email_template_parser - INFO - 2. Parsing CSV file: /var/folders/cg/24130ddn46ngt09zhchcs3dm0000gn/T/tmply685ph6.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-US', 'en-IE'}
+2026-02-12 20:05:27,278 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-12 20:05:27,278 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-12 20:05:27,278 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-12 20:05:29,597 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-12 20:05:33,171 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-12 20:06:01,683 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:06:04,691 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-12 20:06:04,691 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-12 20:06:07,936 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:06:13,953 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-12 20:06:17,435 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:06:30,447 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:06:33,472 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:06:33,475 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-02-12 20:06:33,475 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-12 20:06:38,532 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-12 20:06:53,535 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-12 20:06:54,541 - pages.campaign_page - INFO - Master Language found, adding language copy: en-GB
+2026-02-12 20:06:54,870 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-12 20:07:10,994 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:07:17,006 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-12 20:07:17,029 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 951.28125, 'y': 90, 'width': 257.1171875, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-12 20:07:20,143 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:07:26,157 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-12 20:07:31,218 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-12 20:07:31,227 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-12 20:07:31,518 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-12 20:07:36,579 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-12 20:07:36,590 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-12 20:07:36,609 - pages.content_editor - WARNING - Content block title not found
+2026-02-12 20:07:36,612 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-12 20:07:36,669 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-12 20:07:36,788 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-12 20:07:36,945 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-12 20:07:49,512 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-12 20:07:52,542 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:07:58,559 - services.workflow_service - INFO - Starting processing language version English [en-IE]
+2026-02-12 20:07:58,559 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-12 20:08:03,627 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-12 20:08:04,643 - pages.campaign_page - INFO - Master Language found, adding language copy: en-IE
+2026-02-12 20:08:04,975 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-12 20:08:21,427 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:08:27,442 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-12 20:08:27,466 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 791.78125, 'y': 90, 'width': 218.7421875, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-12 20:08:30,592 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:08:36,605 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-12 20:08:41,667 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-12 20:08:41,672 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-12 20:08:41,975 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-12 20:08:47,028 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-12 20:08:47,039 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-12 20:08:47,059 - pages.content_editor - WARNING - Content block title not found
+2026-02-12 20:08:47,061 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-12 20:08:47,126 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-12 20:08:47,253 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-12 20:08:47,307 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-12 20:09:00,354 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-12 20:09:03,388 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:09:09,400 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-02-12 20:09:09,400 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-12 20:09:14,461 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-12 20:09:17,501 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:09:23,516 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-12 20:09:23,557 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 847.78125, 'y': 90, 'width': 162.4609375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-12 20:09:26,828 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-12 20:09:32,840 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-12 20:09:37,903 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-12 20:09:37,913 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-12 20:09:38,236 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-12 20:09:43,292 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-12 20:09:43,302 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-12 20:09:43,323 - pages.content_editor - WARNING - Content block title not found
+2026-02-12 20:09:43,326 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-12 20:09:43,391 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-12 20:09:43,525 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-12 20:09:43,592 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-12 20:09:54,526 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-12 20:09:54,527 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-13 15:55:15,895 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-13 15:55:15,901 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp29slmxxo.csv --languages en-GB --languages en-IE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-13 15:55:16,941 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-13 15:55:16,944 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp29slmxxo.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US']
+2026-02-13 15:55:16,945 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp29slmxxo.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-US', 'en-IE'}
+2026-02-13 15:55:16,981 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-13 15:55:16,981 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US']
+2026-02-13 15:55:16,982 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-13 15:55:19,607 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-13 15:55:22,961 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-13 15:55:59,819 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-13 15:55:59,819 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-13 15:56:02,874 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:02,952 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:05,991 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-13 15:56:09,647 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:24,366 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:30,206 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:30,231 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-02-13 15:56:30,231 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 15:56:35,260 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 15:56:38,361 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:44,401 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 15:56:44,508 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 951.2875366210938, 'y': 90, 'width': 256.72503662109375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 15:56:48,418 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:56:54,456 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 15:56:59,490 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 15:56:59,509 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 15:57:00,416 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 15:57:05,471 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 15:57:05,486 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 15:57:05,525 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 15:57:05,536 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 15:57:05,829 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 15:57:06,137 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 15:57:06,289 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 15:57:14,608 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-13 15:57:17,683 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:57:23,709 - services.workflow_service - INFO - Starting processing language version English [en-IE]
+2026-02-13 15:57:23,710 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 15:57:28,737 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 15:57:31,841 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:57:37,865 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 15:57:37,913 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 913.6875, 'y': 90, 'width': 218.3499755859375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 15:57:41,396 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:57:47,436 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 15:57:52,470 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 15:57:52,480 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 15:57:53,588 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 15:57:58,610 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 15:57:58,625 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 15:57:58,663 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 15:57:58,675 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 15:57:58,970 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 15:57:59,227 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 15:57:59,423 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 15:58:07,730 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-13 15:58:10,800 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:58:16,844 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-02-13 15:58:16,845 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 15:58:21,867 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 15:58:24,977 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:58:31,017 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 15:58:31,069 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 913.6875, 'y': 90, 'width': 162.0625, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 15:58:35,041 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 15:58:41,074 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 15:58:46,098 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 15:58:46,112 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 15:58:47,262 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 15:58:52,288 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 15:58:52,307 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 15:58:52,354 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 15:58:52,365 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 15:58:52,658 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 15:58:52,912 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 15:58:53,068 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 15:59:01,192 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-13 15:59:01,192 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-13 16:02:41,931 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-13 16:02:41,933 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpqzymbx0u.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-13 16:02:42,858 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-13 16:02:42,876 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpqzymbx0u.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-13 16:02:42,876 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpqzymbx0u.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-GB', 'de-DE', 'en-IE'}
+2026-02-13 16:02:42,905 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-13 16:02:42,905 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-13 16:02:42,905 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-13 16:02:59,078 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-13 16:03:02,974 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-13 16:03:35,106 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-13 16:03:35,107 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-13 16:03:47,205 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-13 16:04:08,580 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:04:22,921 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:04:28,109 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:04:28,127 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-02-13 16:04:28,127 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 16:04:33,180 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 16:04:36,309 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:04:42,357 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 16:04:42,454 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 951.2875366210938, 'y': 90, 'width': 256.72503662109375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 16:04:46,383 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:04:52,423 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 16:04:57,452 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 16:04:57,477 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 16:04:58,417 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 16:05:03,448 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 16:05:03,461 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 16:05:03,497 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 16:05:03,506 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 16:05:03,816 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:05:04,082 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:05:04,288 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 16:05:15,430 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-13 16:05:18,541 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:05:24,583 - services.workflow_service - INFO - Starting processing language version English [en-IE]
+2026-02-13 16:05:24,583 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 16:05:29,614 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 16:05:32,686 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:05:38,726 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 16:05:38,801 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 913.6875, 'y': 90, 'width': 218.3499755859375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 16:05:42,609 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:05:48,655 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 16:05:53,686 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 16:05:53,702 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 16:05:54,905 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 16:05:59,934 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 16:05:59,951 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 16:05:59,983 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 16:05:59,994 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 16:06:00,270 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:06:00,556 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:06:00,746 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 16:06:15,111 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-13 16:06:18,170 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:06:24,203 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-02-13 16:06:24,203 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 16:06:29,225 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 16:06:32,324 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:06:38,369 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 16:06:38,413 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 913.6875, 'y': 90, 'width': 162.0625, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 16:06:41,827 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:06:47,891 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 16:06:52,916 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 16:06:52,935 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 16:06:53,865 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 16:06:58,917 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 16:06:58,934 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 16:06:58,964 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 16:06:58,978 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 16:06:59,271 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:06:59,493 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:06:59,700 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 16:07:08,414 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-02-13 16:07:11,486 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:07:17,518 - services.workflow_service - INFO - Starting processing language version German [de-DE]
+2026-02-13 16:07:17,518 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-13 16:07:22,560 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-13 16:07:23,598 - pages.campaign_page - INFO - Master Language found, adding language copy: de-DE
+2026-02-13 16:07:24,635 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 16:07:37,264 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:07:43,296 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-02-13 16:07:43,358 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 875.2875366210938, 'y': 90, 'width': 256.72503662109375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-02-13 16:07:46,776 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-13 16:07:53,279 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-02-13 16:07:58,338 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-02-13 16:07:58,353 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring email basics...
+2026-02-13 16:07:58,880 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-02-13 16:08:03,905 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-02-13 16:08:03,925 - pages.campaign_page - INFO - ⚙️ [3551] attempting to configuring content blocks...
+2026-02-13 16:08:03,954 - pages.content_editor - WARNING - Content block title not found
+2026-02-13 16:08:03,962 - pages.content_editor - INFO - Updating content block: 6969f72d99d28fd60d000004
+2026-02-13 16:08:04,189 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:08:04,366 - pages.content_editor - INFO - Updating content block: 6969f85099d28fd60d000008
+2026-02-13 16:08:04,482 - pages.campaign_page - INFO - ✅ [3551] attempting to save as draft...
+2026-02-13 16:08:11,845 - services.workflow_service - INFO - ✅ Finished processing language version German
+2026-02-13 16:08:11,845 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 17:43:18,916 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['da-DK', 'de-DE']
+2026-02-18 17:43:18,942 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmps2lvusxz.csv --languages da-DK --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 17:43:20,881 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['da-DK', 'de-DE']
+2026-02-18 17:43:20,901 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmps2lvusxz.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['da-DK', 'de-DE']
+2026-02-18 17:43:20,901 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmps2lvusxz.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'da-DK', 'de-DE'}
+2026-02-18 17:43:20,996 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 17:43:20,996 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['da-DK', 'de-DE']
+2026-02-18 17:43:20,996 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 17:43:37,590 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 17:43:42,540 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 17:44:14,650 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 17:44:14,650 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 17:44:26,721 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 17:44:37,565 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 17:44:43,867 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 17:44:43,867 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 17:55:35,544 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['da-DK', 'de-DE']
+2026-02-18 17:55:35,545 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmps27kyutp.csv --languages da-DK --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 17:55:37,185 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['da-DK', 'de-DE']
+2026-02-18 17:55:37,209 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmps27kyutp.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['da-DK', 'de-DE']
+2026-02-18 17:55:37,210 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmps27kyutp.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE', 'da-DK'}
+2026-02-18 17:55:37,298 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 17:55:37,298 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['da-DK', 'de-DE']
+2026-02-18 17:55:37,298 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 17:55:53,678 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 17:55:57,990 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 17:56:33,101 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 17:56:33,101 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 17:56:36,172 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 17:56:36,216 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 17:56:39,242 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 17:56:42,808 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 17:56:48,986 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 17:56:48,986 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 17:59:08,073 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['da-DK', 'de-DE']
+2026-02-18 17:59:08,075 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpxy67bown.csv --languages da-DK --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 17:59:08,710 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['da-DK', 'de-DE']
+2026-02-18 17:59:08,712 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpxy67bown.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['da-DK', 'de-DE']
+2026-02-18 17:59:08,712 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpxy67bown.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE', 'da-DK'}
+2026-02-18 17:59:08,803 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 17:59:08,804 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['da-DK', 'de-DE']
+2026-02-18 17:59:08,804 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 17:59:10,411 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 17:59:14,733 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 17:59:46,824 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 17:59:46,824 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 17:59:49,906 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 17:59:49,972 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 17:59:53,002 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 17:59:56,618 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:00:02,828 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 18:00:02,829 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 18:10:45,893 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['de-DE']
+2026-02-18 18:10:45,894 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpdnk2o0fg.csv --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:10:46,581 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['de-DE']
+2026-02-18 18:10:46,583 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpdnk2o0fg.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['de-DE']
+2026-02-18 18:10:46,583 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpdnk2o0fg.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE'}
+2026-02-18 18:10:46,603 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 18:10:46,603 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['de-DE']
+2026-02-18 18:10:46,603 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 18:10:48,916 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 18:10:54,054 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 18:11:26,114 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:11:26,114 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 18:11:38,204 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 18:12:00,077 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:12:06,257 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 18:12:06,258 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 18:13:07,624 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['de-DE', 'en-US']
+2026-02-18 18:13:07,625 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpi70zplgr.csv --languages de-DE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:13:08,114 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['de-DE', 'en-US']
+2026-02-18 18:13:08,116 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpi70zplgr.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['de-DE', 'en-US']
+2026-02-18 18:13:08,116 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpi70zplgr.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'de-DE'}
+2026-02-18 18:13:08,135 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 18:13:08,135 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-US', 'de-DE']
+2026-02-18 18:13:08,135 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 18:13:09,489 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 18:13:13,157 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 18:13:40,177 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:13:43,194 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:13:43,194 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 18:13:46,225 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:13:52,249 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 18:13:55,723 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:14:01,901 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 18:14:01,901 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 18:14:42,155 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['de-DE', 'en-US']
+2026-02-18 18:14:42,155 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpntkdw07_.csv --languages de-DE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:14:42,682 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['de-DE', 'en-US']
+2026-02-18 18:14:42,684 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpntkdw07_.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['de-DE', 'en-US']
+2026-02-18 18:14:42,684 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpntkdw07_.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'de-DE'}
+2026-02-18 18:14:42,731 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 18:14:42,732 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-US', 'de-DE']
+2026-02-18 18:14:42,732 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 18:14:44,712 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 18:14:47,710 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 18:15:15,810 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:15:18,822 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:15:18,823 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 18:15:21,871 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:15:27,899 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 18:15:31,385 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:15:37,753 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 18:15:37,753 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 18:29:44,281 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 18:29:44,282 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp8b5touqi.csv --languages en-GB --languages en-IE --languages de-DE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:29:45,028 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 18:29:45,036 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp8b5touqi.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 18:29:45,037 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp8b5touqi.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-IE', 'en-GB', 'de-DE'}
+2026-02-18 18:29:45,075 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 18:29:45,075 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 18:29:45,075 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 18:29:47,534 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 18:29:51,613 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 18:30:23,687 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:30:23,687 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 18:30:26,772 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:30:26,872 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:30:29,905 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 18:30:33,408 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:30:39,776 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 18:30:39,777 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 18:53:04,797 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 18:53:04,797 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpefpr4ymz.csv --languages en-GB --languages en-IE --languages de-DE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:53:05,365 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 18:53:05,368 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpefpr4ymz.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 18:53:05,368 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpefpr4ymz.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-IE', 'de-DE', 'en-US'}
+2026-02-18 18:53:05,400 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 18:53:05,400 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 18:53:05,400 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 18:53:09,047 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 18:53:14,471 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 18:53:46,801 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 18:53:46,801 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 18:53:50,418 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:53:50,559 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:53:53,582 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 18:53:59,385 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 18:54:05,722 - services.workflow_service - WARNING - No campaign rows matched 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 18:54:05,722 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 18:54:05,722 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 19:00:51,264 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 19:00:51,265 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp9tdkdhqm.csv --languages en-GB --languages en-IE --languages de-DE --languages en-US --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:00:52,082 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 19:00:52,110 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp9tdkdhqm.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'de-DE', 'en-US']
+2026-02-18 19:00:52,110 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp9tdkdhqm.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'de-DE', 'en-IE', 'en-GB'}
+2026-02-18 19:00:52,136 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 19:00:52,136 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:00:52,136 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 19:01:14,786 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 19:01:18,658 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 19:01:50,923 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:01:50,924 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 19:01:53,970 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 19:01:54,034 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 19:01:57,233 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 19:02:01,568 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 19:02:38,751 - services.workflow_service - WARNING - No campaign rows matched 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 19:02:38,752 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 19:02:38,752 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 19:47:56,830 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:47:56,834 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpguznp2_1.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:47:58,601 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:47:58,636 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpguznp2_1.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:47:58,637 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpguznp2_1.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-GB', 'de-DE', 'en-IE'}
+2026-02-18 19:47:58,659 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 19:47:58,659 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:47:58,659 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 19:48:20,863 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 19:48:25,313 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 19:48:57,750 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:48:57,750 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 19:49:00,840 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 19:49:06,992 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 19:49:11,192 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 19:49:48,344 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 19:49:48,344 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 19:49:48,344 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 19:57:56,272 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:57:56,274 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpe7rto3jm.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:57:57,902 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:57:57,931 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpe7rto3jm.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:57:57,932 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpe7rto3jm.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'de-DE', 'en-US', 'en-IE'}
+2026-02-18 19:57:57,975 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 19:57:57,975 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:57:57,976 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 19:58:22,432 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 19:58:26,685 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 19:58:58,848 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:58:58,849 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 19:59:10,913 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 19:59:40,967 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Channels")
+    - waiting for" https://sso.gservice.emarsys.net/login/auth-old/bmw_eso_int" navigation to finish...
+    - navigated to "https://suite65.emarsys.net/bootstrap.php?r=home&startpage=1&session_id=2664pMqaXVMg04280116"
+
+2026-02-18 19:59:41,382 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 19:59:56,243 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:59:56,246 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpjshwnhf3.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 19:59:57,312 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:59:57,319 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpjshwnhf3.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:59:57,321 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpjshwnhf3.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE', 'en-GB', 'en-IE', 'en-US'}
+2026-02-18 19:59:57,367 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 19:59:57,367 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 19:59:57,367 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 19:59:59,154 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 20:00:03,626 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 20:00:28,669 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:00:28,832 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:00:31,868 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:00:31,869 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 20:00:34,906 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:00:40,940 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 20:00:45,287 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:01:22,692 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 20:20:32,124 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 20:20:32,125 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 20:29:07,680 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:29:07,682 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp5qltchr_.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:29:08,655 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:29:08,682 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp5qltchr_.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:29:08,682 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp5qltchr_.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'de-DE', 'en-IE', 'en-GB'}
+2026-02-18 20:29:08,715 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 20:29:08,715 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:29:08,715 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 20:29:39,711 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 20:29:45,705 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 20:30:22,528 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:30:22,528 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 20:30:25,589 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:30:25,670 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:30:28,695 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 20:30:32,870 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:31:10,082 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 20:33:15,659 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:33:21,680 - services.workflow_service - WARNING - Falling back to first editable row after search for 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'.
+2026-02-18 20:33:24,723 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:33:30,744 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-02-18 20:33:30,744 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:33:35,854 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:33:50,862 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:33:54,940 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:34:00,968 - services.workflow_service - INFO - Starting processing language version English [en-IE]
+2026-02-18 20:34:00,968 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:34:05,998 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:34:21,013 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:34:25,068 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:34:31,100 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-02-18 20:34:31,100 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:34:36,119 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:34:51,128 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:34:55,207 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:35:01,243 - services.workflow_service - INFO - Starting processing language version German [de-DE]
+2026-02-18 20:35:01,244 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:35:06,267 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:35:21,279 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:35:22,294 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 20:38:02,695 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:38:02,698 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpb1f7n2dm.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:38:03,662 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:38:03,665 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpb1f7n2dm.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:38:03,665 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpb1f7n2dm.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE', 'en-IE', 'en-US', 'en-GB'}
+2026-02-18 20:38:03,713 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 20:38:03,713 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:38:03,713 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 20:38:07,307 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 20:38:16,979 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 20:38:49,077 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:38:49,077 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 20:39:01,213 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 20:39:31,238 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Channels")
+    - waiting for navigation to finish...
+    - navigated to "https://emea.prod.alpha.sso.bmwgroup.com/auth/SSORedirect/metaAlias/alpha/saml20-alpha?ReqID=id-e53PoVKUbCT1baM34&index=null&acsURL=https://sso.gservice.emarsys.net/login/auth/back&spEntityID=nsp-eso…"
+    - locator resolved to <button type="button" aria-haspopup="true" aria-label="Channels" aria-expanded="false" class="e-navigation__action" tracking-id="channels_new_main" menu-item-id="channels_new_main" tracking-action="Clicked_MainMenu">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="e-dialog e-dialog-visible e-dialog-active e-dialog-first e-dialog-last">…</div> from <e-float-container class="e-float-container-default">…</e-float-container> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="e-dialog e-dialog-visible e-dialog-active e-dialog-first e-dialog-last">…</div> from <e-float-container class="e-float-container-default">…</e-float-container> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div class="e-dialog e-dialog-visible e-dialog-active e-dialog-first e-dialog-last">…</div> from <e-float-container class="e-float-container-default">…</e-float-container> subtree intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+
+2026-02-18 20:39:31,733 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 20:40:23,650 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:40:23,651 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpyx5c0672.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:40:24,196 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:40:24,198 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpyx5c0672.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:40:24,199 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpyx5c0672.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-IE', 'en-GB', 'de-DE'}
+2026-02-18 20:40:24,255 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 20:40:24,255 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:40:24,255 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 20:40:25,954 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 20:40:30,583 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 20:41:03,794 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:41:03,795 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 20:41:06,885 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:41:06,962 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:41:09,982 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 20:41:14,668 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:41:51,923 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 20:43:56,996 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:44:03,019 - services.workflow_service - WARNING - Falling back to first editable row after search for 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'.
+2026-02-18 20:44:06,786 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:44:12,819 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-02-18 20:44:12,819 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:44:17,885 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:44:32,896 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:44:36,970 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:44:42,986 - services.workflow_service - INFO - Starting processing language version English [en-IE]
+2026-02-18 20:44:42,986 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:44:48,002 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:45:03,008 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:45:07,100 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:45:13,140 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-02-18 20:45:13,140 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:45:18,169 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:45:33,182 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:45:37,241 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:45:43,273 - services.workflow_service - INFO - Starting processing language version German [de-DE]
+2026-02-18 20:45:43,273 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-02-18 20:45:48,289 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-02-18 20:46:03,301 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-02-18 20:46:04,318 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 20:49:18,098 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:49:18,099 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpr9x3gxye.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:49:19,166 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:49:19,169 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpr9x3gxye.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:49:19,169 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpr9x3gxye.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'de-DE', 'en-IE', 'en-US'}
+2026-02-18 20:49:19,199 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 20:49:19,199 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:49:19,199 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 20:49:43,813 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 20:49:48,058 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 20:50:20,150 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:50:20,150 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 20:50:32,207 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 20:50:51,725 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 20:51:29,091 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 20:51:59,061 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 6
+2026-02-18 20:51:59,061 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 20:51:59,062 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 20:59:42,877 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:59:42,880 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpcndntce6.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 20:59:44,065 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:59:44,091 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpcndntce6.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:59:44,091 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpcndntce6.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'de-DE', 'en-IE', 'en-GB'}
+2026-02-18 20:59:44,125 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 20:59:44,126 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 20:59:44,126 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 21:00:06,844 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 21:00:13,004 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 21:00:45,116 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:00:45,116 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 21:00:57,170 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 21:01:02,796 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:18:10,282 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:10,283 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmptnbjp22o.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:18:10,946 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:10,949 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmptnbjp22o.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:10,949 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmptnbjp22o.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE', 'en-IE', 'en-US', 'en-GB'}
+2026-02-18 21:18:10,975 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 21:18:10,975 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:10,975 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 21:18:13,077 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 21:18:19,111 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 21:18:37,461 - services.workflow_service - INFO - Matched campaign row candidates: 1
+2026-02-18 21:18:37,495 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 21:18:37,495 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 21:18:39,221 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:18:39,221 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 21:18:39,239 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 21:18:39,243 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Target page, context or browser has been closed
+2026-02-18 21:18:39,417 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 21:18:42,496 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:42,498 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpfuh_qfeg.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:18:43,046 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:43,048 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpfuh_qfeg.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:43,048 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpfuh_qfeg.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'de-DE', 'en-US', 'en-IE'}
+2026-02-18 21:18:43,075 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 21:18:43,075 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:18:43,075 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 21:18:45,464 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 21:18:50,459 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 21:19:22,547 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:19:22,548 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 21:19:25,618 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:19:25,711 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:19:28,734 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 21:19:33,100 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:19:51,242 - services.workflow_service - INFO - Search submitted for campaign 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-02-18 21:19:52,350 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 21:19:52,398 - services.workflow_service - INFO - Starting hover+edit fallback across 10 rows
+2026-02-18 21:20:05,147 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 10
+2026-02-18 21:20:05,147 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 21:20:05,147 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 21:31:24,432 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:31:24,434 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp1e51_hio.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:31:25,842 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:31:25,871 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp1e51_hio.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:31:25,872 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp1e51_hio.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-US', 'de-DE', 'en-IE'}
+2026-02-18 21:31:25,906 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 21:31:25,906 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:31:25,906 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 21:31:49,108 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 21:31:54,281 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 21:32:26,402 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:32:26,402 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 21:32:29,477 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:32:29,533 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:32:32,552 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 21:32:36,895 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:32:55,013 - services.workflow_service - INFO - Search submitted for campaign 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-02-18 21:32:56,035 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: ['', '', '', '', '']
+2026-02-18 21:32:56,051 - services.workflow_service - INFO - Starting hover+edit fallback across 10 rows
+2026-02-18 21:33:08,798 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 10
+2026-02-18 21:33:08,798 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 21:33:08,798 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 21:40:30,577 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:40:30,600 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp4h5idjag.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:40:31,349 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:40:31,351 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp4h5idjag.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:40:31,351 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp4h5idjag.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-US', 'en-GB', 'en-IE', 'de-DE'}
+2026-02-18 21:40:31,380 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 21:40:31,381 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:40:31,381 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 21:40:33,576 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 21:40:38,145 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 21:41:10,957 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:41:10,957 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 21:41:14,035 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:41:14,076 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:41:17,105 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 21:41:21,743 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:41:39,958 - services.workflow_service - INFO - Search submitted for campaign 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-02-18 21:41:44,004 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:41:50,042 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-02-18 21:41:53,375 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-02-18 21:41:53,385 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-02-18 21:41:53,385 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-02-18 21:41:53,385 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 21:41:53,385 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-02-18 21:42:20,773 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:42:20,782 - service - INFO - Running command: C:\Users\chandnik\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpzwf6lh3m.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:42:21,888 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:42:21,926 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpzwf6lh3m.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:42:21,926 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpzwf6lh3m.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'de-DE', 'en-IE', 'en-US'}
+2026-02-18 21:42:21,970 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-02-18 21:42:21,970 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-02-18 21:42:21,970 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-02-18 21:42:42,978 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-02-18 21:42:46,619 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-02-18 21:43:18,736 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-02-18 21:43:18,737 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-02-18 21:43:21,872 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:43:27,923 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-02-18 21:43:34,113 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:43:52,251 - services.workflow_service - INFO - Search submitted for campaign 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-02-18 21:43:56,212 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-02-18 21:44:02,248 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-02-18 21:44:05,340 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-02-18 21:44:05,346 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-02-18 21:44:05,347 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-02-18 21:44:05,347 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-02-18 21:44:05,347 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-04 15:52:15,671 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:52:15,673 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp9pktgg6f.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 15:52:16,452 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:52:16,471 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp9pktgg6f.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:52:16,472 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp9pktgg6f.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-IE', 'en-GB', 'en-US', 'de-DE'}
+2026-03-04 15:52:16,496 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-04 15:52:16,496 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:52:16,496 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-04 15:52:30,989 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-04 15:52:35,655 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-04 15:53:07,817 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 15:53:07,817 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-04 15:53:19,922 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-03-04 15:53:49,983 - utils.playwright_provider - ERROR - ❌ An error occurred: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="Channels")
+
+2026-03-04 15:53:50,174 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-04 15:54:36,772 - service - INFO - Upload filters received - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:54:36,776 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpptowk7si.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 15:54:37,592 - __main__ - INFO - Filters - IDs: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:54:37,597 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpptowk7si.csv, delimiter: ',', filter_ids: ['TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:54:37,597 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpptowk7si.csv with filters IDs: {'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-IE', 'en-US', 'de-DE', 'en-GB'}
+2026-03-04 15:54:37,634 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-04 15:54:37,635 - __main__ - INFO - Campaign [TME_CK_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 15:54:37,635 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-04 15:54:39,389 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-04 15:54:43,666 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-04 15:55:15,761 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_CK_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 15:55:15,761 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-04 15:55:27,823 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-03-04 15:55:57,256 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 15:56:15,396 - services.workflow_service - INFO - Search submitted for campaign 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-03-04 15:56:19,354 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 15:56:25,387 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-03-04 15:56:28,216 - services.workflow_service - WARNING - No campaign rows matched 'TME_CK_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-03-04 15:56:28,224 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-03-04 15:56:28,224 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-03-04 15:56:28,224 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-03-04 15:56:28,224 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-04 17:51:32,773 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:51:32,775 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp4587uir1.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 17:51:33,700 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:51:33,725 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp4587uir1.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:51:33,725 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp4587uir1.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-GB', 'en-IE', 'de-DE', 'en-US'}
+2026-03-04 17:51:33,768 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-04 17:51:33,768 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:51:33,769 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-04 17:51:48,830 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-04 17:51:51,525 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-04 17:52:23,635 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 17:52:23,636 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-04 17:52:26,725 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:52:26,808 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:52:29,848 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-03-04 17:52:33,919 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:52:52,093 - services.workflow_service - INFO - Search submitted for campaign 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-03-04 17:52:56,140 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:53:02,179 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-03-04 17:53:05,912 - services.workflow_service - WARNING - No campaign rows matched 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-03-04 17:53:05,920 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-03-04 17:53:05,921 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-03-04 17:53:05,921 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-03-04 17:53:05,921 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-04 17:54:29,637 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:54:29,640 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmppgo170mb.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 17:54:30,347 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:54:30,350 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmppgo170mb.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:54:30,350 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmppgo170mb.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-IE', 'de-DE', 'en-US', 'en-GB'}
+2026-03-04 17:54:30,390 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-04 17:54:30,391 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:54:30,391 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-04 17:54:32,051 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-04 17:54:35,949 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-04 17:55:08,090 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 17:55:08,090 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-04 17:55:11,189 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:55:11,258 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:55:14,308 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-03-04 17:55:18,513 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:55:36,678 - services.workflow_service - INFO - Search submitted for campaign 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-03-04 17:55:40,748 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:55:46,794 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-03-04 17:55:50,527 - services.workflow_service - WARNING - No campaign rows matched 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-03-04 17:55:50,540 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-03-04 17:55:50,540 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-03-04 17:55:50,540 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-03-04 17:55:50,541 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-04 17:57:07,368 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:57:07,371 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpukl0sjle.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 17:57:08,426 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:57:08,432 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpukl0sjle.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:57:08,433 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpukl0sjle.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'de-DE', 'en-US', 'en-IE', 'en-GB'}
+2026-03-04 17:57:08,465 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-04 17:57:08,466 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 17:57:08,466 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-04 17:57:21,761 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-04 17:57:25,002 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-04 17:57:57,865 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 17:57:57,865 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-04 17:58:00,917 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:58:00,963 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:58:03,994 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-03-04 17:58:08,200 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:58:26,367 - services.workflow_service - INFO - Search submitted for campaign 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-03-04 17:58:30,427 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 17:58:36,471 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-03-04 17:58:40,063 - services.workflow_service - WARNING - No campaign rows matched 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-03-04 17:58:40,077 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-03-04 17:58:40,077 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-03-04 17:58:40,077 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-03-04 17:58:40,077 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-04 18:06:54,931 - service - INFO - Upload filters received - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 18:06:54,935 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp6hhx7ag8.csv --languages en-GB --languages en-IE --languages en-US --languages de-DE --ids TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 18:06:55,897 - __main__ - INFO - Filters - IDs: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], Languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 18:06:55,900 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp6hhx7ag8.csv, delimiter: ',', filter_ids: ['TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'], filter_languages: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 18:06:55,901 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp6hhx7ag8.csv with filters IDs: {'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'} and Languages: {'en-IE', 'en-GB', 'de-DE', 'en-US'}
+2026-03-04 18:06:55,934 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-04 18:06:55,934 - __main__ - INFO - Campaign [TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM] locales queued: ['en-GB', 'en-IE', 'en-US', 'de-DE']
+2026-03-04 18:06:55,934 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-04 18:06:59,517 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-04 18:07:03,923 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-04 18:07:39,393 - utils.playwright_provider - INFO - 🚀 Opening master campaign with name: TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM
+2026-03-04 18:07:39,393 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-04 18:07:42,522 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 18:07:42,628 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 18:07:45,662 - pages.dashboard_page - INFO - 📋 Navigating to campaigns section...
+2026-03-04 18:07:50,378 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 18:08:08,637 - services.workflow_service - INFO - Search submitted for campaign 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'
+2026-03-04 18:08:12,725 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-04 18:08:18,768 - services.workflow_service - INFO - Trying direct edit action from filtered results
+2026-03-04 18:08:21,996 - services.workflow_service - WARNING - No campaign rows matched 'TME_TEST_MINI_ORDER_CANCELLATION_53-1_EM'. Visible sample rows: []
+2026-03-04 18:08:22,004 - services.workflow_service - INFO - Starting hover+edit fallback across 0 rows
+2026-03-04 18:08:22,005 - services.workflow_service - WARNING - No editable row found after search fallback. Rows scanned: 0
+2026-03-04 18:08:22,005 - utils.playwright_provider - ERROR - ❌ Master campaign not found
+2026-03-04 18:08:22,005 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-05 18:52:12,435 - service - INFO - Upload filters received - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 18:52:12,445 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpqzjy4gj_.csv --languages en-US --languages de-DE --ids 3550
+2026-03-05 18:52:13,851 - __main__ - INFO - Filters - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 18:52:13,875 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpqzjy4gj_.csv, delimiter: ',', filter_ids: ['3550'], filter_languages: ['en-US', 'de-DE']
+2026-03-05 18:52:13,875 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpqzjy4gj_.csv with filters IDs: {'3550'} and Languages: {'en-US', 'de-DE'}
+2026-03-05 18:52:13,895 - services.email_template_parser - ERROR - Error reading CSV file: 'utf-8' codec can't decode byte 0xf6 in position 2387: invalid start byte
+2026-03-05 18:52:13,895 - __main__ - ERROR - ❌ No campaigns found in the data source. Exiting.
+2026-03-05 18:53:29,384 - service - INFO - Upload filters received - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 18:53:29,405 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpaojvnrfh.csv --languages en-US --languages de-DE --ids 3550
+2026-03-05 18:53:29,937 - __main__ - INFO - Filters - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 18:53:29,940 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpaojvnrfh.csv, delimiter: ',', filter_ids: ['3550'], filter_languages: ['en-US', 'de-DE']
+2026-03-05 18:53:29,940 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpaojvnrfh.csv with filters IDs: {'3550'} and Languages: {'de-DE', 'en-US'}
+2026-03-05 18:53:29,969 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-05 18:53:29,969 - __main__ - INFO - Campaign [3550] locales queued: ['en-US', 'de-DE']
+2026-03-05 18:53:29,969 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-05 18:53:44,247 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-05 18:54:01,735 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-05 18:54:36,953 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3550
+2026-03-05 18:54:36,953 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-05 18:54:53,499 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:54:53,645 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:54:53,947 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:54:53,958 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-03-05 18:54:53,958 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 18:54:59,012 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-05 18:55:14,031 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-03-05 18:55:17,235 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:55:23,268 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 18:55:23,406 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box=None visible=False enabled=True aria-disabled=false aria-expanded=false
+2026-03-05 18:55:48,487 - pages.campaign_page - WARNING - ⚠️ [3550] unable to select language [en-US]: Locator expected to be visible
+Actual value: hidden 
+Call log:
+  - Expect "to_be_visible" with timeout 20000ms
+  - waiting for locator("cb-multilanguage-locale-selector div[role='button']").first
+    23 × locator resolved to <div tabindex="0" role="button" class="e-selectnew" aria-expanded="false" aria-disabled="false" aria-haspopup="listbox" aria-label="<vce-language-name>English (United States)</vce-language-name> - master">…</div>
+       - unexpected value "hidden"
+
+2026-03-05 18:55:48,487 - services.workflow_service - WARNING - Skipping content update because locale switch failed: [en-US]
+2026-03-05 18:55:51,542 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:55:57,582 - services.workflow_service - INFO - Starting processing language version German [de-DE]
+2026-03-05 18:55:57,582 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 18:56:12,639 - pages.vertical_menu - WARNING - ⚠️ Menu content did not become visible for: locales
+2026-03-05 18:56:13,653 - pages.campaign_page - INFO - Master Language found, adding language copy: de-DE
+2026-03-05 18:56:14,572 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 18:56:40,044 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:56:46,088 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 18:56:46,176 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 739.2250366210938, 'y': 70, 'width': 256.7249755859375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-03-05 18:56:50,017 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 18:56:56,050 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-05 18:57:01,074 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-05 18:57:01,094 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring email basics...
+2026-03-05 18:57:02,267 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-05 18:57:07,313 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-05 18:57:07,331 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring content blocks...
+2026-03-05 18:57:07,360 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 18:57:07,479 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 18:57:07,506 - pages.campaign_page - WARNING - ⚠️ [3550] something went wrong: Locator.hover: Element is not visible
+Call log:
+  - waiting for locator("vce-iframe iframe").content_frame.locator("[e-block-id=\"69413200109d273491000006\"]").nth(1)
+    - locator resolved to <e-vce-positioner-block e-block-util="" class="block-toolbar" e-block-id="69413200109d273491000006"></e-vce-positioner-block>
+  - attempting hover action
+    - scrolling into view if needed
+
+2026-03-05 18:57:07,531 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 18:57:16,506 - services.workflow_service - INFO - ✅ Finished processing language version German
+2026-03-05 18:57:16,506 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-05 19:35:25,172 - service - INFO - Upload filters received - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 19:35:25,179 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmphty965zl.csv --languages en-US --languages de-DE --ids 3550
+2026-03-05 19:35:26,621 - __main__ - INFO - Filters - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 19:35:26,654 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmphty965zl.csv, delimiter: ',', filter_ids: ['3550'], filter_languages: ['en-US', 'de-DE']
+2026-03-05 19:35:26,654 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmphty965zl.csv with filters IDs: {'3550'} and Languages: {'de-DE', 'en-US'}
+2026-03-05 19:35:26,705 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-05 19:35:26,705 - __main__ - INFO - Campaign [3550] locales queued: ['en-US', 'de-DE']
+2026-03-05 19:35:26,705 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-05 19:35:48,816 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-05 19:36:00,643 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-05 19:36:35,371 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3550
+2026-03-05 19:36:35,371 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-05 19:37:03,721 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:37:03,802 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:37:04,106 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:37:04,120 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-03-05 19:37:04,120 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 19:37:09,184 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-05 19:37:12,297 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:37:18,330 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 19:37:18,437 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 1207.2249755859375, 'y': 70, 'width': 256.72509765625, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-03-05 19:37:22,015 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:37:28,056 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-05 19:37:33,090 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-05 19:37:33,102 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring email basics...
+2026-03-05 19:37:33,795 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-05 19:37:38,822 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-05 19:37:38,846 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring content blocks...
+2026-03-05 19:37:38,882 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 19:37:39,015 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 19:37:39,046 - pages.campaign_page - WARNING - ⚠️ [3550] something went wrong: Locator.hover: Element is not visible
+Call log:
+  - waiting for locator("vce-iframe iframe").content_frame.locator("[e-block-id=\"69413200109d273491000006\"]").nth(1)
+    - locator resolved to <e-vce-positioner-block e-block-util="" class="block-toolbar" e-block-id="69413200109d273491000006"></e-vce-positioner-block>
+  - attempting hover action
+    - scrolling into view if needed
+
+2026-03-05 19:37:39,048 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 19:37:46,496 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-03-05 19:37:49,546 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:37:55,585 - services.workflow_service - INFO - Starting processing language version German [de-DE]
+2026-03-05 19:37:55,585 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 19:38:00,616 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-05 19:38:03,694 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:38:09,715 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 19:38:09,769 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 739.2250366210938, 'y': 54.79999923706055, 'width': 256.7249755859375, 'height': 36.000003814697266} visible=True enabled=True aria-disabled=false aria-expanded=true
+2026-03-05 19:38:13,333 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:38:19,366 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-05 19:38:24,396 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-05 19:38:24,410 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring email basics...
+2026-03-05 19:38:25,360 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-05 19:38:30,390 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-05 19:38:30,409 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring content blocks...
+2026-03-05 19:38:30,442 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 19:38:30,613 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 19:38:30,641 - pages.campaign_page - WARNING - ⚠️ [3550] something went wrong: Locator.hover: Element is not visible
+Call log:
+  - waiting for locator("vce-iframe iframe").content_frame.locator("[e-block-id=\"69413200109d273491000006\"]").nth(1)
+    - locator resolved to <e-vce-positioner-block e-block-util="" class="block-toolbar" e-block-id="69413200109d273491000006"></e-vce-positioner-block>
+  - attempting hover action
+    - scrolling into view if needed
+
+2026-03-05 19:38:30,643 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 19:38:37,823 - services.workflow_service - INFO - ✅ Finished processing language version German
+2026-03-05 19:38:37,823 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-05 19:56:08,687 - service - INFO - Upload filters received - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 19:56:08,690 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp7htgs8li.csv --languages en-US --languages de-DE --ids 3550
+2026-03-05 19:56:10,191 - __main__ - INFO - Filters - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 19:56:10,212 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp7htgs8li.csv, delimiter: ',', filter_ids: ['3550'], filter_languages: ['en-US', 'de-DE']
+2026-03-05 19:56:10,212 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp7htgs8li.csv with filters IDs: {'3550'} and Languages: {'en-US', 'de-DE'}
+2026-03-05 19:56:10,261 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-05 19:56:10,261 - __main__ - INFO - Campaign [3550] locales queued: ['en-US', 'de-DE']
+2026-03-05 19:56:10,261 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-05 19:56:26,827 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-05 19:56:32,586 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-05 19:57:04,728 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3550
+2026-03-05 19:57:04,728 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-05 19:57:10,289 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-03-05 19:57:10,289 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 19:57:10,328 - utils.playwright_provider - ERROR - ❌ An error occurred: Page.evaluate: Target page, context or browser has been closed
+2026-03-05 19:57:10,328 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-05 19:57:11,439 - service - INFO - Upload filters received - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 19:57:11,442 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmp96gwjq6k.csv --languages en-US --languages de-DE --ids 3550
+2026-03-05 19:57:12,072 - __main__ - INFO - Filters - IDs: ['3550'], Languages: ['en-US', 'de-DE']
+2026-03-05 19:57:12,075 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmp96gwjq6k.csv, delimiter: ',', filter_ids: ['3550'], filter_languages: ['en-US', 'de-DE']
+2026-03-05 19:57:12,075 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmp96gwjq6k.csv with filters IDs: {'3550'} and Languages: {'en-US', 'de-DE'}
+2026-03-05 19:57:12,125 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-05 19:57:12,125 - __main__ - INFO - Campaign [3550] locales queued: ['en-US', 'de-DE']
+2026-03-05 19:57:12,125 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-05 19:57:13,655 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-05 19:57:19,426 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-05 19:57:48,074 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:57:51,106 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3550
+2026-03-05 19:57:51,106 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-05 19:58:15,506 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:58:18,598 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:58:18,611 - services.workflow_service - INFO - Starting processing language version English [en-US]
+2026-03-05 19:58:18,611 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 19:58:23,633 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-05 19:58:26,747 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:58:32,792 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 19:58:32,882 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 1207.2249755859375, 'y': 70, 'width': 256.72509765625, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-03-05 19:58:36,403 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:58:42,461 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-05 19:58:47,489 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-05 19:58:47,506 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring email basics...
+2026-03-05 19:58:48,546 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-05 19:58:53,591 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-05 19:58:53,609 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring content blocks...
+2026-03-05 19:58:53,643 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 19:58:53,901 - pages.content_editor - INFO - Updating content block: 694132da109d273491000009
+2026-03-05 19:58:54,062 - pages.content_editor - INFO - Updating content block: 694132da109d273491000009
+2026-03-05 19:58:54,201 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 19:59:02,025 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-03-05 19:59:05,085 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:59:11,122 - services.workflow_service - INFO - Starting processing language version German [de-DE]
+2026-03-05 19:59:11,123 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 19:59:16,144 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-05 19:59:19,239 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:59:25,293 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 19:59:25,349 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 739.2250366210938, 'y': 54.79999923706055, 'width': 256.7249755859375, 'height': 36.000003814697266} visible=True enabled=True aria-disabled=false aria-expanded=true
+2026-03-05 19:59:29,049 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 19:59:35,096 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-05 19:59:40,125 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-05 19:59:40,146 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring email basics...
+2026-03-05 19:59:41,374 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-05 19:59:46,424 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-05 19:59:46,443 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring content blocks...
+2026-03-05 19:59:46,478 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 19:59:46,722 - pages.content_editor - INFO - Updating content block: 694132da109d273491000009
+2026-03-05 19:59:46,875 - pages.content_editor - INFO - Updating content block: 694132da109d273491000009
+2026-03-05 19:59:47,024 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 19:59:56,482 - services.workflow_service - INFO - ✅ Finished processing language version German
+2026-03-05 19:59:56,483 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-05 20:37:46,353 - service - INFO - Upload filters received - IDs: ['3550'], Languages: ['en-GB']
+2026-03-05 20:37:46,355 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpzwr9pctu.csv --languages en-GB --ids 3550
+2026-03-05 20:37:47,630 - __main__ - INFO - Filters - IDs: ['3550'], Languages: ['en-GB']
+2026-03-05 20:37:47,649 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpzwr9pctu.csv, delimiter: ',', filter_ids: ['3550'], filter_languages: ['en-GB']
+2026-03-05 20:37:47,649 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpzwr9pctu.csv with filters IDs: {'3550'} and Languages: {'en-GB'}
+2026-03-05 20:37:47,688 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-05 20:37:47,688 - __main__ - INFO - Campaign [3550] locales queued: ['en-GB']
+2026-03-05 20:37:47,688 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-05 20:38:06,497 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-05 20:38:18,750 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-05 20:38:51,200 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3550
+2026-03-05 20:38:51,201 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-05 20:39:12,930 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 20:39:13,005 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 20:39:13,406 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 20:39:13,421 - services.workflow_service - INFO - Starting processing language version English [en-GB]
+2026-03-05 20:39:13,422 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-05 20:39:18,481 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-05 20:39:19,526 - pages.campaign_page - INFO - Master Language found, adding language copy: en-GB
+2026-03-05 20:39:20,327 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 20:39:32,786 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 20:39:38,821 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-05 20:39:38,876 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 739.2250366210938, 'y': 70, 'width': 256.7249755859375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-03-05 20:39:42,508 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-05 20:39:48,539 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-05 20:39:53,564 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-05 20:39:53,577 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring email basics...
+2026-03-05 20:39:54,462 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-05 20:39:59,514 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-05 20:39:59,532 - pages.campaign_page - INFO - ⚙️ [3550] attempting to configuring content blocks...
+2026-03-05 20:39:59,561 - pages.content_editor - INFO - Updating content block: 69413200109d273491000006
+2026-03-05 20:39:59,830 - pages.content_editor - INFO - Updating content block: 694132da109d273491000009
+2026-03-05 20:39:59,981 - pages.content_editor - INFO - Updating content block: 694132da109d273491000009
+2026-03-05 20:40:00,142 - pages.campaign_page - INFO - ✅ [3550] attempting to save as draft...
+2026-03-05 20:40:09,954 - services.workflow_service - INFO - ✅ Finished processing language version English
+2026-03-05 20:40:09,954 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-10 14:12:56,497 - service - INFO - Upload filters received - IDs: ['3980'], Languages: ['de_AT']
+2026-03-10 14:12:56,511 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpjcecys7d.csv --languages de_AT --ids 3980
+2026-03-10 14:12:57,985 - __main__ - INFO - Filters - IDs: ['3980'], Languages: ['de_AT']
+2026-03-10 14:12:58,001 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpjcecys7d.csv, delimiter: ',', filter_ids: ['3980'], filter_languages: ['de_AT']
+2026-03-10 14:12:58,002 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpjcecys7d.csv with filters IDs: {'3980'} and Languages: {'de_AT'}
+2026-03-10 14:12:58,052 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-10 14:12:58,052 - __main__ - INFO - Campaign [3980] locales queued: ['de_AT']
+2026-03-10 14:12:58,052 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-10 14:13:14,356 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-10 14:13:23,095 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-10 14:13:55,278 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3980
+2026-03-10 14:13:55,278 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-10 14:14:08,964 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-10 14:14:15,031 - services.workflow_service - INFO - Starting processing language version German [de-AT]
+2026-03-10 14:14:15,031 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-10 14:14:20,127 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-10 14:14:23,228 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-10 14:14:29,271 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-10 14:14:29,367 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 901.2750244140625, 'y': 90, 'width': 256.7249755859375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-03-10 14:14:33,145 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-10 14:14:39,191 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-10 14:14:44,218 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-10 14:14:44,234 - pages.campaign_page - INFO - ⚙️ [3980] attempting to configuring email basics...
+2026-03-10 14:14:44,925 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-10 14:14:49,973 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-10 14:14:49,995 - pages.campaign_page - INFO - ⚙️ [3980] attempting to configuring content blocks...
+2026-03-10 14:14:50,032 - pages.content_editor - INFO - Updating content block: 6953a7237d413f71fe000004
+2026-03-10 14:14:50,170 - pages.content_editor - INFO - Updating content block: 6953a76e7d413f71fe000006
+2026-03-10 14:14:50,481 - pages.content_editor - INFO - Updating content block: 6953a76e7d413f71fe000006
+2026-03-10 14:14:50,626 - pages.campaign_page - INFO - ✅ [3980] attempting to save as draft...
+2026-03-10 14:14:58,232 - services.workflow_service - INFO - ✅ Finished processing language version German
+2026-03-10 14:14:58,233 - utils.playwright_provider - INFO - 🔒 Closing browser...
+2026-03-10 14:20:51,520 - service - INFO - Upload filters received - IDs: ['3980'], Languages: ['de_AT']
+2026-03-10 14:20:51,522 - service - INFO - Running command: C:\Windows\System32\venv\Scripts\python.exe main.py --csv_file C:\Users\chandnik\AppData\Local\Temp\tmpk3paltwu.csv --languages de_AT --ids 3980
+2026-03-10 14:20:52,306 - __main__ - INFO - Filters - IDs: ['3980'], Languages: ['de_AT']
+2026-03-10 14:20:52,311 - services.email_template_parser - INFO - Initialized EmailTemplateParser with file: C:\Users\chandnik\AppData\Local\Temp\tmpk3paltwu.csv, delimiter: ',', filter_ids: ['3980'], filter_languages: ['de_AT']
+2026-03-10 14:20:52,311 - services.email_template_parser - INFO - 2. Parsing CSV file: C:\Users\chandnik\AppData\Local\Temp\tmpk3paltwu.csv with filters IDs: {'3980'} and Languages: {'de_AT'}
+2026-03-10 14:20:52,342 - __main__ - INFO - ✅ Loaded 1 campaigns.
+2026-03-10 14:20:52,342 - __main__ - INFO - Campaign [3980] locales queued: ['de_AT']
+2026-03-10 14:20:52,342 - __main__ - INFO - 🚀 Starting automation workflow...
+2026-03-10 14:20:54,327 - pages.login_page - INFO - 🔐 Logging into the application...
+2026-03-10 14:21:00,953 - pages.login_page - WARNING - SSO enabled, please continue with login in the browser..
+2026-03-10 14:21:33,799 - utils.playwright_provider - INFO - 🚀 Opening master campaign with ID: 3980
+2026-03-10 14:21:33,799 - services.workflow_service - INFO - 🔄 Navigating to the master campaign
+2026-03-10 14:21:49,556 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-10 14:21:55,596 - services.workflow_service - INFO - Starting processing language version German [de-AT]
+2026-03-10 14:21:55,597 - pages.vertical_menu - INFO - 📂 Selecting menu item: locales
+2026-03-10 14:22:00,646 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #locales
+2026-03-10 14:22:03,750 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-10 14:22:09,787 - services.workflow_service - INFO - Selecting context language, starting content update...
+2026-03-10 14:22:09,860 - pages.campaign_page - INFO - [debug] locale_dropdown_button: box={'x': 901.2750244140625, 'y': 90, 'width': 256.7249755859375, 'height': 36} visible=True enabled=True aria-disabled=false aria-expanded=false
+2026-03-10 14:22:13,600 - pages.popup_dialogs - INFO - ❌ Closed a pop-up dialog.
+2026-03-10 14:22:19,641 - pages.vertical_menu - INFO - 📂 Selecting menu item: email-basics
+2026-03-10 14:22:24,666 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #email-basics
+2026-03-10 14:22:24,679 - pages.campaign_page - INFO - ⚙️ [3980] attempting to configuring email basics...
+2026-03-10 14:22:25,457 - pages.vertical_menu - INFO - 📂 Selecting menu item: blocks
+2026-03-10 14:22:30,507 - pages.vertical_menu - WARNING - ⚠️ Menu hash was not applied in time: #blocks
+2026-03-10 14:22:30,523 - pages.campaign_page - INFO - ⚙️ [3980] attempting to configuring content blocks...
+2026-03-10 14:22:30,551 - pages.content_editor - INFO - Updating content block: 6953a7237d413f71fe000004
+2026-03-10 14:22:30,674 - pages.content_editor - INFO - Updating content block: 6953a76e7d413f71fe000006
+2026-03-10 14:22:30,992 - pages.content_editor - INFO - Updating content block: 6953a76e7d413f71fe000006
+2026-03-10 14:22:31,137 - pages.campaign_page - INFO - ✅ [3980] attempting to save as draft...
+2026-03-10 14:22:39,182 - services.workflow_service - INFO - ✅ Finished processing language version German
+2026-03-10 14:22:39,183 - utils.playwright_provider - INFO - 🔒 Closing browser...

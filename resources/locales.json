@@ -1,0 +1,4004 @@
+{
+    "af": {
+        "languageName": "Afrikaans",
+        "countryName": "",
+        "languageCode": "af",
+        "localeCode": "af"
+    },
+    "ak": {
+        "languageName": "Akan",
+        "countryName": "",
+        "languageCode": "ak",
+        "localeCode": "ak"
+    },
+    "am": {
+        "languageName": "Amharic",
+        "countryName": "",
+        "languageCode": "am",
+        "localeCode": "am"
+    },
+    "ar": {
+        "languageName": "Arabic",
+        "countryName": "",
+        "languageCode": "ar",
+        "localeCode": "ar"
+    },
+    "as": {
+        "languageName": "Assamese",
+        "countryName": "",
+        "languageCode": "as",
+        "localeCode": "as"
+    },
+    "az": {
+        "languageName": "Azerbaijani",
+        "countryName": "",
+        "languageCode": "az",
+        "localeCode": "az"
+    },
+    "be": {
+        "languageName": "Belarusian",
+        "countryName": "",
+        "languageCode": "be",
+        "localeCode": "be"
+    },
+    "bg": {
+        "languageName": "Bulgarian",
+        "countryName": "",
+        "languageCode": "bg",
+        "localeCode": "bg"
+    },
+    "bm": {
+        "languageName": "Bambara",
+        "countryName": "",
+        "languageCode": "bm",
+        "localeCode": "bm"
+    },
+    "bn": {
+        "languageName": "Bangla",
+        "countryName": "",
+        "languageCode": "bn",
+        "localeCode": "bn"
+    },
+    "bo": {
+        "languageName": "Tibetan",
+        "countryName": "",
+        "languageCode": "bo",
+        "localeCode": "bo"
+    },
+    "br": {
+        "languageName": "Breton",
+        "countryName": "",
+        "languageCode": "br",
+        "localeCode": "br"
+    },
+    "bs": {
+        "languageName": "Bosnian",
+        "countryName": "",
+        "languageCode": "bs",
+        "localeCode": "bs"
+    },
+    "ca": {
+        "languageName": "Catalan",
+        "countryName": "",
+        "languageCode": "ca",
+        "localeCode": "ca"
+    },
+    "ce": {
+        "languageName": "Chechen",
+        "countryName": "",
+        "languageCode": "ce",
+        "localeCode": "ce"
+    },
+    "cs": {
+        "languageName": "Czech",
+        "countryName": "",
+        "languageCode": "cs",
+        "localeCode": "cs"
+    },
+    "cv": {
+        "languageName": "Chuvash",
+        "countryName": "",
+        "languageCode": "cv",
+        "localeCode": "cv"
+    },
+    "cy": {
+        "languageName": "Welsh",
+        "countryName": "",
+        "languageCode": "cy",
+        "localeCode": "cy"
+    },
+    "da": {
+        "languageName": "Danish",
+        "countryName": "",
+        "languageCode": "da",
+        "localeCode": "da"
+    },
+    "de": {
+        "languageName": "German",
+        "countryName": "",
+        "languageCode": "de",
+        "localeCode": "de"
+    },
+    "dz": {
+        "languageName": "Dzongkha",
+        "countryName": "",
+        "languageCode": "dz",
+        "localeCode": "dz"
+    },
+    "ee": {
+        "languageName": "Ewe",
+        "countryName": "",
+        "languageCode": "ee",
+        "localeCode": "ee"
+    },
+    "el": {
+        "languageName": "Greek",
+        "countryName": "",
+        "languageCode": "el",
+        "localeCode": "el"
+    },
+    "en": {
+        "languageName": "English",
+        "countryName": "",
+        "languageCode": "en",
+        "localeCode": "en"
+    },
+    "eo": {
+        "languageName": "Esperanto",
+        "countryName": "",
+        "languageCode": "eo",
+        "localeCode": "eo"
+    },
+    "es": {
+        "languageName": "Spanish",
+        "countryName": "",
+        "languageCode": "es",
+        "localeCode": "es"
+    },
+    "et": {
+        "languageName": "Estonian",
+        "countryName": "",
+        "languageCode": "et",
+        "localeCode": "et"
+    },
+    "eu": {
+        "languageName": "Basque",
+        "countryName": "",
+        "languageCode": "eu",
+        "localeCode": "eu"
+    },
+    "fa": {
+        "languageName": "Persian",
+        "countryName": "",
+        "languageCode": "fa",
+        "localeCode": "fa"
+    },
+    "ff": {
+        "languageName": "Fula",
+        "countryName": "",
+        "languageCode": "ff",
+        "localeCode": "ff"
+    },
+    "fi": {
+        "languageName": "Finnish",
+        "countryName": "",
+        "languageCode": "fi",
+        "localeCode": "fi"
+    },
+    "fo": {
+        "languageName": "Faroese",
+        "countryName": "",
+        "languageCode": "fo",
+        "localeCode": "fo"
+    },
+    "fr": {
+        "languageName": "French",
+        "countryName": "",
+        "languageCode": "fr",
+        "localeCode": "fr"
+    },
+    "fy": {
+        "languageName": "Western Frisian",
+        "countryName": "",
+        "languageCode": "fy",
+        "localeCode": "fy"
+    },
+    "ga": {
+        "languageName": "Irish",
+        "countryName": "",
+        "languageCode": "ga",
+        "localeCode": "ga"
+    },
+    "gd": {
+        "languageName": "Scottish Gaelic",
+        "countryName": "",
+        "languageCode": "gd",
+        "localeCode": "gd"
+    },
+    "gl": {
+        "languageName": "Galician",
+        "countryName": "",
+        "languageCode": "gl",
+        "localeCode": "gl"
+    },
+    "gu": {
+        "languageName": "Gujarati",
+        "countryName": "",
+        "languageCode": "gu",
+        "localeCode": "gu"
+    },
+    "gv": {
+        "languageName": "Manx",
+        "countryName": "",
+        "languageCode": "gv",
+        "localeCode": "gv"
+    },
+    "ha": {
+        "languageName": "Hausa",
+        "countryName": "",
+        "languageCode": "ha",
+        "localeCode": "ha"
+    },
+    "he": {
+        "languageName": "Hebrew",
+        "countryName": "",
+        "languageCode": "he",
+        "localeCode": "he"
+    },
+    "hi": {
+        "languageName": "Hindi",
+        "countryName": "",
+        "languageCode": "hi",
+        "localeCode": "hi"
+    },
+    "hr": {
+        "languageName": "Croatian",
+        "countryName": "",
+        "languageCode": "hr",
+        "localeCode": "hr"
+    },
+    "hu": {
+        "languageName": "Hungarian",
+        "countryName": "",
+        "languageCode": "hu",
+        "localeCode": "hu"
+    },
+    "hy": {
+        "languageName": "Armenian",
+        "countryName": "",
+        "languageCode": "hy",
+        "localeCode": "hy"
+    },
+    "ia": {
+        "languageName": "Interlingua",
+        "countryName": "",
+        "languageCode": "ia",
+        "localeCode": "ia"
+    },
+    "id": {
+        "languageName": "Indonesian",
+        "countryName": "",
+        "languageCode": "id",
+        "localeCode": "id"
+    },
+    "ie": {
+        "languageName": "Interlingue",
+        "countryName": "",
+        "languageCode": "ie",
+        "localeCode": "ie"
+    },
+    "ig": {
+        "languageName": "Igbo",
+        "countryName": "",
+        "languageCode": "ig",
+        "localeCode": "ig"
+    },
+    "ii": {
+        "languageName": "Sichuan Yi",
+        "countryName": "",
+        "languageCode": "ii",
+        "localeCode": "ii"
+    },
+    "is": {
+        "languageName": "Icelandic",
+        "countryName": "",
+        "languageCode": "is",
+        "localeCode": "is"
+    },
+    "it": {
+        "languageName": "Italian",
+        "countryName": "",
+        "languageCode": "it",
+        "localeCode": "it"
+    },
+    "ja": {
+        "languageName": "Japanese",
+        "countryName": "",
+        "languageCode": "ja",
+        "localeCode": "ja"
+    },
+    "jv": {
+        "languageName": "Javanese",
+        "countryName": "",
+        "languageCode": "jv",
+        "localeCode": "jv"
+    },
+    "ka": {
+        "languageName": "Georgian",
+        "countryName": "",
+        "languageCode": "ka",
+        "localeCode": "ka"
+    },
+    "ki": {
+        "languageName": "Kikuyu",
+        "countryName": "",
+        "languageCode": "ki",
+        "localeCode": "ki"
+    },
+    "kk": {
+        "languageName": "Kazakh",
+        "countryName": "",
+        "languageCode": "kk",
+        "localeCode": "kk"
+    },
+    "kl": {
+        "languageName": "Kalaallisut",
+        "countryName": "",
+        "languageCode": "kl",
+        "localeCode": "kl"
+    },
+    "km": {
+        "languageName": "Khmer",
+        "countryName": "",
+        "languageCode": "km",
+        "localeCode": "km"
+    },
+    "kn": {
+        "languageName": "Kannada",
+        "countryName": "",
+        "languageCode": "kn",
+        "localeCode": "kn"
+    },
+    "ko": {
+        "languageName": "Korean",
+        "countryName": "",
+        "languageCode": "ko",
+        "localeCode": "ko"
+    },
+    "ks": {
+        "languageName": "Kashmiri",
+        "countryName": "",
+        "languageCode": "ks",
+        "localeCode": "ks"
+    },
+    "ku": {
+        "languageName": "Kurdish",
+        "countryName": "",
+        "languageCode": "ku",
+        "localeCode": "ku"
+    },
+    "kw": {
+        "languageName": "Cornish",
+        "countryName": "",
+        "languageCode": "kw",
+        "localeCode": "kw"
+    },
+    "ky": {
+        "languageName": "Kyrgyz",
+        "countryName": "",
+        "languageCode": "ky",
+        "localeCode": "ky"
+    },
+    "lb": {
+        "languageName": "Luxembourgish",
+        "countryName": "",
+        "languageCode": "lb",
+        "localeCode": "lb"
+    },
+    "lg": {
+        "languageName": "Ganda",
+        "countryName": "",
+        "languageCode": "lg",
+        "localeCode": "lg"
+    },
+    "ln": {
+        "languageName": "Lingala",
+        "countryName": "",
+        "languageCode": "ln",
+        "localeCode": "ln"
+    },
+    "lo": {
+        "languageName": "Lao",
+        "countryName": "",
+        "languageCode": "lo",
+        "localeCode": "lo"
+    },
+    "lt": {
+        "languageName": "Lithuanian",
+        "countryName": "",
+        "languageCode": "lt",
+        "localeCode": "lt"
+    },
+    "lu": {
+        "languageName": "Luba-Katanga",
+        "countryName": "",
+        "languageCode": "lu",
+        "localeCode": "lu"
+    },
+    "lv": {
+        "languageName": "Latvian",
+        "countryName": "",
+        "languageCode": "lv",
+        "localeCode": "lv"
+    },
+    "mg": {
+        "languageName": "Malagasy",
+        "countryName": "",
+        "languageCode": "mg",
+        "localeCode": "mg"
+    },
+    "mi": {
+        "languageName": "Māori",
+        "countryName": "",
+        "languageCode": "mi",
+        "localeCode": "mi"
+    },
+    "mk": {
+        "languageName": "Macedonian",
+        "countryName": "",
+        "languageCode": "mk",
+        "localeCode": "mk"
+    },
+    "ml": {
+        "languageName": "Malayalam",
+        "countryName": "",
+        "languageCode": "ml",
+        "localeCode": "ml"
+    },
+    "mn": {
+        "languageName": "Mongolian",
+        "countryName": "",
+        "languageCode": "mn",
+        "localeCode": "mn"
+    },
+    "mr": {
+        "languageName": "Marathi",
+        "countryName": "",
+        "languageCode": "mr",
+        "localeCode": "mr"
+    },
+    "ms": {
+        "languageName": "Malay",
+        "countryName": "",
+        "languageCode": "ms",
+        "localeCode": "ms"
+    },
+    "mt": {
+        "languageName": "Maltese",
+        "countryName": "",
+        "languageCode": "mt",
+        "localeCode": "mt"
+    },
+    "my": {
+        "languageName": "Burmese",
+        "countryName": "",
+        "languageCode": "my",
+        "localeCode": "my"
+    },
+    "nb": {
+        "languageName": "Norwegian Bokm",
+        "countryName": "",
+        "languageCode": "nb",
+        "localeCode": "nb"
+    },
+    "nd": {
+        "languageName": "North Ndebele",
+        "countryName": "",
+        "languageCode": "nd",
+        "localeCode": "nd"
+    },
+    "ne": {
+        "languageName": "Nepali",
+        "countryName": "",
+        "languageCode": "ne",
+        "localeCode": "ne"
+    },
+    "nl": {
+        "languageName": "Dutch",
+        "countryName": "",
+        "languageCode": "nl",
+        "localeCode": "nl"
+    },
+    "nn": {
+        "languageName": "Norwegian Nynorsk",
+        "countryName": "",
+        "languageCode": "nn",
+        "localeCode": "nn"
+    },
+    "no": {
+        "languageName": "Norwegian",
+        "countryName": "",
+        "languageCode": "no",
+        "localeCode": "no"
+    },
+    "oc": {
+        "languageName": "Occitan",
+        "countryName": "",
+        "languageCode": "oc",
+        "localeCode": "oc"
+    },
+    "om": {
+        "languageName": "Oromo",
+        "countryName": "",
+        "languageCode": "om",
+        "localeCode": "om"
+    },
+    "or": {
+        "languageName": "Odia",
+        "countryName": "",
+        "languageCode": "or",
+        "localeCode": "or"
+    },
+    "os": {
+        "languageName": "Ossetic",
+        "countryName": "",
+        "languageCode": "os",
+        "localeCode": "os"
+    },
+    "pa": {
+        "languageName": "Punjabi",
+        "countryName": "",
+        "languageCode": "pa",
+        "localeCode": "pa"
+    },
+    "pl": {
+        "languageName": "Polish",
+        "countryName": "",
+        "languageCode": "pl",
+        "localeCode": "pl"
+    },
+    "ps": {
+        "languageName": "Pashto",
+        "countryName": "",
+        "languageCode": "ps",
+        "localeCode": "ps"
+    },
+    "pt": {
+        "languageName": "Portuguese",
+        "countryName": "",
+        "languageCode": "pt",
+        "localeCode": "pt"
+    },
+    "qu": {
+        "languageName": "Quechua",
+        "countryName": "",
+        "languageCode": "qu",
+        "localeCode": "qu"
+    },
+    "rm": {
+        "languageName": "Romansh",
+        "countryName": "",
+        "languageCode": "rm",
+        "localeCode": "rm"
+    },
+    "rn": {
+        "languageName": "Rundi",
+        "countryName": "",
+        "languageCode": "rn",
+        "localeCode": "rn"
+    },
+    "ro": {
+        "languageName": "Romanian",
+        "countryName": "",
+        "languageCode": "ro",
+        "localeCode": "ro"
+    },
+    "ru": {
+        "languageName": "Russian",
+        "countryName": "",
+        "languageCode": "ru",
+        "localeCode": "ru"
+    },
+    "rw": {
+        "languageName": "Kinyarwanda",
+        "countryName": "",
+        "languageCode": "rw",
+        "localeCode": "rw"
+    },
+    "sa": {
+        "languageName": "Sanskrit",
+        "countryName": "",
+        "languageCode": "sa",
+        "localeCode": "sa"
+    },
+    "sc": {
+        "languageName": "Sardinian",
+        "countryName": "",
+        "languageCode": "sc",
+        "localeCode": "sc"
+    },
+    "sd": {
+        "languageName": "Sindhi",
+        "countryName": "",
+        "languageCode": "sd",
+        "localeCode": "sd"
+    },
+    "se": {
+        "languageName": "Northern Sami",
+        "countryName": "",
+        "languageCode": "se",
+        "localeCode": "se"
+    },
+    "sg": {
+        "languageName": "Sango",
+        "countryName": "",
+        "languageCode": "sg",
+        "localeCode": "sg"
+    },
+    "sh": {
+        "languageName": "Serbo-Croatian",
+        "countryName": "",
+        "languageCode": "sh",
+        "localeCode": "sh"
+    },
+    "si": {
+        "languageName": "Sinhala",
+        "countryName": "",
+        "languageCode": "si",
+        "localeCode": "si"
+    },
+    "sk": {
+        "languageName": "Slovak",
+        "countryName": "",
+        "languageCode": "sk",
+        "localeCode": "sk"
+    },
+    "sl": {
+        "languageName": "Slovenian",
+        "countryName": "",
+        "languageCode": "sl",
+        "localeCode": "sl"
+    },
+    "sn": {
+        "languageName": "Shona",
+        "countryName": "",
+        "languageCode": "sn",
+        "localeCode": "sn"
+    },
+    "so": {
+        "languageName": "Somali",
+        "countryName": "",
+        "languageCode": "so",
+        "localeCode": "so"
+    },
+    "sq": {
+        "languageName": "Albanian",
+        "countryName": "",
+        "languageCode": "sq",
+        "localeCode": "sq"
+    },
+    "sr": {
+        "languageName": "Serbian",
+        "countryName": "",
+        "languageCode": "sr",
+        "localeCode": "sr"
+    },
+    "st": {
+        "languageName": "Southern Sotho",
+        "countryName": "",
+        "languageCode": "st",
+        "localeCode": "st"
+    },
+    "su": {
+        "languageName": "Sundanese",
+        "countryName": "",
+        "languageCode": "su",
+        "localeCode": "su"
+    },
+    "sv": {
+        "languageName": "Swedish",
+        "countryName": "",
+        "languageCode": "sv",
+        "localeCode": "sv"
+    },
+    "sw": {
+        "languageName": "Swahili",
+        "countryName": "",
+        "languageCode": "sw",
+        "localeCode": "sw"
+    },
+    "ta": {
+        "languageName": "Tamil",
+        "countryName": "",
+        "languageCode": "ta",
+        "localeCode": "ta"
+    },
+    "te": {
+        "languageName": "Telugu",
+        "countryName": "",
+        "languageCode": "te",
+        "localeCode": "te"
+    },
+    "tg": {
+        "languageName": "Tajik",
+        "countryName": "",
+        "languageCode": "tg",
+        "localeCode": "tg"
+    },
+    "th": {
+        "languageName": "Thai",
+        "countryName": "",
+        "languageCode": "th",
+        "localeCode": "th"
+    },
+    "ti": {
+        "languageName": "Tigrinya",
+        "countryName": "",
+        "languageCode": "ti",
+        "localeCode": "ti"
+    },
+    "tk": {
+        "languageName": "Turkmen",
+        "countryName": "",
+        "languageCode": "tk",
+        "localeCode": "tk"
+    },
+    "tl": {
+        "languageName": "Tagalog",
+        "countryName": "",
+        "languageCode": "tl",
+        "localeCode": "tl"
+    },
+    "tn": {
+        "languageName": "Tswana",
+        "countryName": "",
+        "languageCode": "tn",
+        "localeCode": "tn"
+    },
+    "to": {
+        "languageName": "Tongan",
+        "countryName": "",
+        "languageCode": "to",
+        "localeCode": "to"
+    },
+    "tr": {
+        "languageName": "Turkish",
+        "countryName": "",
+        "languageCode": "tr",
+        "localeCode": "tr"
+    },
+    "tt": {
+        "languageName": "Tatar",
+        "countryName": "",
+        "languageCode": "tt",
+        "localeCode": "tt"
+    },
+    "ug": {
+        "languageName": "Uyghur",
+        "countryName": "",
+        "languageCode": "ug",
+        "localeCode": "ug"
+    },
+    "uk": {
+        "languageName": "Ukrainian",
+        "countryName": "",
+        "languageCode": "uk",
+        "localeCode": "uk"
+    },
+    "ur": {
+        "languageName": "Urdu",
+        "countryName": "",
+        "languageCode": "ur",
+        "localeCode": "ur"
+    },
+    "uz": {
+        "languageName": "Uzbek",
+        "countryName": "",
+        "languageCode": "uz",
+        "localeCode": "uz"
+    },
+    "vi": {
+        "languageName": "Vietnamese",
+        "countryName": "",
+        "languageCode": "vi",
+        "localeCode": "vi"
+    },
+    "wo": {
+        "languageName": "Wolof",
+        "countryName": "",
+        "languageCode": "wo",
+        "localeCode": "wo"
+    },
+    "xh": {
+        "languageName": "Xhosa",
+        "countryName": "",
+        "languageCode": "xh",
+        "localeCode": "xh"
+    },
+    "yi": {
+        "languageName": "Yiddish",
+        "countryName": "",
+        "languageCode": "yi",
+        "localeCode": "yi"
+    },
+    "yo": {
+        "languageName": "Yoruba",
+        "countryName": "",
+        "languageCode": "yo",
+        "localeCode": "yo"
+    },
+    "za": {
+        "languageName": "Zhuang",
+        "countryName": "",
+        "languageCode": "za",
+        "localeCode": "za"
+    },
+    "zh": {
+        "languageName": "Chinese",
+        "countryName": "",
+        "languageCode": "zh",
+        "localeCode": "zh"
+    },
+    "zu": {
+        "languageName": "Zulu",
+        "countryName": "",
+        "languageCode": "zu",
+        "localeCode": "zu"
+    },
+    "af_NA": {
+        "languageName": "Afrikaans",
+        "countryName": "Namibia",
+        "languageCode": "af",
+        "localeCode": "af-NA"
+    },
+    "af_ZA": {
+        "languageName": "Afrikaans",
+        "countryName": "South Africa",
+        "languageCode": "af",
+        "localeCode": "af-ZA"
+    },
+    "ak_GH": {
+        "languageName": "Akan",
+        "countryName": "Ghana",
+        "languageCode": "ak",
+        "localeCode": "ak-GH"
+    },
+    "am_ET": {
+        "languageName": "Amharic",
+        "countryName": "Ethiopia",
+        "languageCode": "am",
+        "localeCode": "am-ET"
+    },
+    "ar_AE": {
+        "languageName": "Arabic",
+        "countryName": "United Arab Emirates",
+        "languageCode": "ar",
+        "localeCode": "ar-AE"
+    },
+    "ar_BH": {
+        "languageName": "Arabic",
+        "countryName": "Bahrain",
+        "languageCode": "ar",
+        "localeCode": "ar-BH"
+    },
+    "ar_DJ": {
+        "languageName": "Arabic",
+        "countryName": "Djibouti",
+        "languageCode": "ar",
+        "localeCode": "ar-DJ"
+    },
+    "ar_DZ": {
+        "languageName": "Arabic",
+        "countryName": "Algeria",
+        "languageCode": "ar",
+        "localeCode": "ar-DZ"
+    },
+    "ar_EG": {
+        "languageName": "Arabic",
+        "countryName": "Egypt",
+        "languageCode": "ar",
+        "localeCode": "ar-EG"
+    },
+    "ar_EH": {
+        "languageName": "Arabic",
+        "countryName": "Western Sahara",
+        "languageCode": "ar",
+        "localeCode": "ar-EH"
+    },
+    "ar_ER": {
+        "languageName": "Arabic",
+        "countryName": "Eritrea",
+        "languageCode": "ar",
+        "localeCode": "ar-ER"
+    },
+    "ar_IL": {
+        "languageName": "Arabic",
+        "countryName": "Israel",
+        "languageCode": "ar",
+        "localeCode": "ar-IL"
+    },
+    "ar_IQ": {
+        "languageName": "Arabic",
+        "countryName": "Iraq",
+        "languageCode": "ar",
+        "localeCode": "ar-IQ"
+    },
+    "ar_JO": {
+        "languageName": "Arabic",
+        "countryName": "Jordan",
+        "languageCode": "ar",
+        "localeCode": "ar-JO"
+    },
+    "ar_KM": {
+        "languageName": "Arabic",
+        "countryName": "Comoros",
+        "languageCode": "ar",
+        "localeCode": "ar-KM"
+    },
+    "ar_KW": {
+        "languageName": "Arabic",
+        "countryName": "Kuwait",
+        "languageCode": "ar",
+        "localeCode": "ar-KW"
+    },
+    "ar_LB": {
+        "languageName": "Arabic",
+        "countryName": "Lebanon",
+        "languageCode": "ar",
+        "localeCode": "ar-LB"
+    },
+    "ar_LY": {
+        "languageName": "Arabic",
+        "countryName": "Libya",
+        "languageCode": "ar",
+        "localeCode": "ar-LY"
+    },
+    "ar_MA": {
+        "languageName": "Arabic",
+        "countryName": "Morocco",
+        "languageCode": "ar",
+        "localeCode": "ar-MA"
+    },
+    "ar_MR": {
+        "languageName": "Arabic",
+        "countryName": "Mauritania",
+        "languageCode": "ar",
+        "localeCode": "ar-MR"
+    },
+    "ar_OM": {
+        "languageName": "Arabic",
+        "countryName": "Oman",
+        "languageCode": "ar",
+        "localeCode": "ar-OM"
+    },
+    "ar_PS": {
+        "languageName": "Arabic",
+        "countryName": "Palestinian Territories",
+        "languageCode": "ar",
+        "localeCode": "ar-PS"
+    },
+    "ar_QA": {
+        "languageName": "Arabic",
+        "countryName": "Qatar",
+        "languageCode": "ar",
+        "localeCode": "ar-QA"
+    },
+    "ar_SA": {
+        "languageName": "Arabic",
+        "countryName": "Saudi Arabia",
+        "languageCode": "ar",
+        "localeCode": "ar-SA"
+    },
+    "ar_SD": {
+        "languageName": "Arabic",
+        "countryName": "Sudan",
+        "languageCode": "ar",
+        "localeCode": "ar-SD"
+    },
+    "ar_SO": {
+        "languageName": "Arabic",
+        "countryName": "Somalia",
+        "languageCode": "ar",
+        "localeCode": "ar-SO"
+    },
+    "ar_SS": {
+        "languageName": "Arabic",
+        "countryName": "South Sudan",
+        "languageCode": "ar",
+        "localeCode": "ar-SS"
+    },
+    "ar_SY": {
+        "languageName": "Arabic",
+        "countryName": "Syria",
+        "languageCode": "ar",
+        "localeCode": "ar-SY"
+    },
+    "ar_TD": {
+        "languageName": "Arabic",
+        "countryName": "Chad",
+        "languageCode": "ar",
+        "localeCode": "ar-TD"
+    },
+    "ar_TN": {
+        "languageName": "Arabic",
+        "countryName": "Tunisia",
+        "languageCode": "ar",
+        "localeCode": "ar-TN"
+    },
+    "ar_YE": {
+        "languageName": "Arabic",
+        "countryName": "Yemen",
+        "languageCode": "ar",
+        "localeCode": "ar-YE"
+    },
+    "as_IN": {
+        "languageName": "Assamese",
+        "countryName": "India",
+        "languageCode": "as",
+        "localeCode": "as-IN"
+    },
+    "az_AZ": {
+        "languageName": "Azerbaijani",
+        "countryName": "Azerbaijan",
+        "languageCode": "az",
+        "localeCode": "az-AZ"
+    },
+    "be_BY": {
+        "languageName": "Belarusian",
+        "countryName": "Belarus",
+        "languageCode": "be",
+        "localeCode": "be-BY"
+    },
+    "bg_BG": {
+        "languageName": "Bulgarian",
+        "countryName": "Bulgaria",
+        "languageCode": "bg",
+        "localeCode": "bg-BG"
+    },
+    "bm_ML": {
+        "languageName": "Bambara",
+        "countryName": "Mali",
+        "languageCode": "bm",
+        "localeCode": "bm-ML"
+    },
+    "bn_BD": {
+        "languageName": "Bangla",
+        "countryName": "Bangladesh",
+        "languageCode": "bn",
+        "localeCode": "bn-BD"
+    },
+    "bn_IN": {
+        "languageName": "Bangla",
+        "countryName": "India",
+        "languageCode": "bn",
+        "localeCode": "bn-IN"
+    },
+    "bo_CN": {
+        "languageName": "Tibetan",
+        "countryName": "China",
+        "languageCode": "bo",
+        "localeCode": "bo-CN"
+    },
+    "bo_IN": {
+        "languageName": "Tibetan",
+        "countryName": "India",
+        "languageCode": "bo",
+        "localeCode": "bo-IN"
+    },
+    "br_FR": {
+        "languageName": "Breton",
+        "countryName": "France",
+        "languageCode": "br",
+        "localeCode": "br-FR"
+    },
+    "bs_BA": {
+        "languageName": "Bosnian",
+        "countryName": "Bosnia & Herzegovina",
+        "languageCode": "bs",
+        "localeCode": "bs-BA"
+    },
+    "ca_AD": {
+        "languageName": "Catalan",
+        "countryName": "Andorra",
+        "languageCode": "ca",
+        "localeCode": "ca-AD"
+    },
+    "ca_ES": {
+        "languageName": "Catalan",
+        "countryName": "Spain",
+        "languageCode": "ca",
+        "localeCode": "ca-ES"
+    },
+    "ca_FR": {
+        "languageName": "Catalan",
+        "countryName": "France",
+        "languageCode": "ca",
+        "localeCode": "ca-FR"
+    },
+    "ca_IT": {
+        "languageName": "Catalan",
+        "countryName": "Italy",
+        "languageCode": "ca",
+        "localeCode": "ca-IT"
+    },
+    "ce_RU": {
+        "languageName": "Chechen",
+        "countryName": "Russia",
+        "languageCode": "ce",
+        "localeCode": "ce-RU"
+    },
+    "cs_CZ": {
+        "languageName": "Czech",
+        "countryName": "Czech Republic",
+        "languageCode": "cs",
+        "localeCode": "cs-CZ"
+    },
+    "cv_RU": {
+        "languageName": "Chuvash",
+        "countryName": "Russia",
+        "languageCode": "cv",
+        "localeCode": "cv-RU"
+    },
+    "cy_GB": {
+        "languageName": "Welsh",
+        "countryName": "United Kingdom",
+        "languageCode": "cy",
+        "localeCode": "cy-GB"
+    },
+    "da_DK": {
+        "languageName": "Danish",
+        "countryName": "Denmark",
+        "languageCode": "da",
+        "localeCode": "da-DK"
+    },
+    "da_GL": {
+        "languageName": "Danish",
+        "countryName": "Greenland",
+        "languageCode": "da",
+        "localeCode": "da-GL"
+    },
+    "de_AT": {
+        "languageName": "German",
+        "countryName": "Austria",
+        "languageCode": "de",
+        "localeCode": "de-AT"
+    },
+    "de_BE": {
+        "languageName": "German",
+        "countryName": "Belgium",
+        "languageCode": "de",
+        "localeCode": "de-BE"
+    },
+    "de_CH": {
+        "languageName": "German",
+        "countryName": "Switzerland",
+        "languageCode": "de",
+        "localeCode": "de-CH"
+    },
+    "de_DE": {
+        "languageName": "German",
+        "countryName": "Germany",
+        "languageCode": "de",
+        "localeCode": "de-DE"
+    },
+    "de_IT": {
+        "languageName": "German",
+        "countryName": "Italy",
+        "languageCode": "de",
+        "localeCode": "de-IT"
+    },
+    "de_LI": {
+        "languageName": "German",
+        "countryName": "Liechtenstein",
+        "languageCode": "de",
+        "localeCode": "de-LI"
+    },
+    "de_LU": {
+        "languageName": "German",
+        "countryName": "Luxembourg",
+        "languageCode": "de",
+        "localeCode": "de-LU"
+    },
+    "dz_BT": {
+        "languageName": "Dzongkha",
+        "countryName": "Bhutan",
+        "languageCode": "dz",
+        "localeCode": "dz-BT"
+    },
+    "ee_GH": {
+        "languageName": "Ewe",
+        "countryName": "Ghana",
+        "languageCode": "ee",
+        "localeCode": "ee-GH"
+    },
+    "ee_TG": {
+        "languageName": "Ewe",
+        "countryName": "Togo",
+        "languageCode": "ee",
+        "localeCode": "ee-TG"
+    },
+    "el_CY": {
+        "languageName": "Greek",
+        "countryName": "Cyprus",
+        "languageCode": "el",
+        "localeCode": "el-CY"
+    },
+    "el_GR": {
+        "languageName": "Greek",
+        "countryName": "Greece",
+        "languageCode": "el",
+        "localeCode": "el-GR"
+    },
+    "en_AE": {
+        "languageName": "English",
+        "countryName": "United Arab Emirates",
+        "languageCode": "en",
+        "localeCode": "en-AE"
+    },
+    "en_AG": {
+        "languageName": "English",
+        "countryName": "Antigua & Barbuda",
+        "languageCode": "en",
+        "localeCode": "en-AG"
+    },
+    "en_AI": {
+        "languageName": "English",
+        "countryName": "Anguilla",
+        "languageCode": "en",
+        "localeCode": "en-AI"
+    },
+    "en_AS": {
+        "languageName": "English",
+        "countryName": "American Samoa",
+        "languageCode": "en",
+        "localeCode": "en-AS"
+    },
+    "en_AT": {
+        "languageName": "English",
+        "countryName": "Austria",
+        "languageCode": "en",
+        "localeCode": "en-AT"
+    },
+    "en_AU": {
+        "languageName": "English",
+        "countryName": "Australia",
+        "languageCode": "en",
+        "localeCode": "en-AU"
+    },
+    "en_BB": {
+        "languageName": "English",
+        "countryName": "Barbados",
+        "languageCode": "en",
+        "localeCode": "en-BB"
+    },
+    "en_BE": {
+        "languageName": "English",
+        "countryName": "Belgium",
+        "languageCode": "en",
+        "localeCode": "en-BE"
+    },
+    "en_BI": {
+        "languageName": "English",
+        "countryName": "Burundi",
+        "languageCode": "en",
+        "localeCode": "en-BI"
+    },
+    "en_BM": {
+        "languageName": "English",
+        "countryName": "Bermuda",
+        "languageCode": "en",
+        "localeCode": "en-BM"
+    },
+    "en_BS": {
+        "languageName": "English",
+        "countryName": "Bahamas",
+        "languageCode": "en",
+        "localeCode": "en-BS"
+    },
+    "en_BW": {
+        "languageName": "English",
+        "countryName": "Botswana",
+        "languageCode": "en",
+        "localeCode": "en-BW"
+    },
+    "en_BZ": {
+        "languageName": "English",
+        "countryName": "Belize",
+        "languageCode": "en",
+        "localeCode": "en-BZ"
+    },
+    "en_CA": {
+        "languageName": "English",
+        "countryName": "Canada",
+        "languageCode": "en",
+        "localeCode": "en-CA"
+    },
+    "en_CC": {
+        "languageName": "English",
+        "countryName": "Cocos [Keeling] Islands",
+        "languageCode": "en",
+        "localeCode": "en-CC"
+    },
+    "en_CH": {
+        "languageName": "English",
+        "countryName": "Switzerland",
+        "languageCode": "en",
+        "localeCode": "en-CH"
+    },
+    "en_CK": {
+        "languageName": "English",
+        "countryName": "Cook Islands",
+        "languageCode": "en",
+        "localeCode": "en-CK"
+    },
+    "en_CM": {
+        "languageName": "English",
+        "countryName": "Cameroon",
+        "languageCode": "en",
+        "localeCode": "en-CM"
+    },
+    "en_CX": {
+        "languageName": "English",
+        "countryName": "Christmas Island",
+        "languageCode": "en",
+        "localeCode": "en-CX"
+    },
+    "en_CY": {
+        "languageName": "English",
+        "countryName": "Cyprus",
+        "languageCode": "en",
+        "localeCode": "en-CY"
+    },
+    "en_CZ": {
+        "languageName": "English",
+        "countryName": "Czechia",
+        "languageCode": "en",
+        "localeCode": "en-CZ"
+    },
+    "en_DE": {
+        "languageName": "English",
+        "countryName": "Germany",
+        "languageCode": "en",
+        "localeCode": "en-DE"
+    },
+    "en_DK": {
+        "languageName": "English",
+        "countryName": "Denmark",
+        "languageCode": "en",
+        "localeCode": "en-DK"
+    },
+    "en_DM": {
+        "languageName": "English",
+        "countryName": "Dominica",
+        "languageCode": "en",
+        "localeCode": "en-DM"
+    },
+    "en_ER": {
+        "languageName": "English",
+        "countryName": "Eritrea",
+        "languageCode": "en",
+        "localeCode": "en-ER"
+    },
+    "en_ES": {
+        "languageName": "English",
+        "countryName": "Spain",
+        "languageCode": "en",
+        "localeCode": "en-ES"
+    },
+    "en_FI": {
+        "languageName": "English",
+        "countryName": "Finland",
+        "languageCode": "en",
+        "localeCode": "en-FI"
+    },
+    "en_FJ": {
+        "languageName": "English",
+        "countryName": "Fiji",
+        "languageCode": "en",
+        "localeCode": "en-FJ"
+    },
+    "en_FK": {
+        "languageName": "English",
+        "countryName": "Falkland Islands",
+        "languageCode": "en",
+        "localeCode": "en-FK"
+    },
+    "en_FM": {
+        "languageName": "English",
+        "countryName": "Micronesia",
+        "languageCode": "en",
+        "localeCode": "en-FM"
+    },
+    "en_FR": {
+        "languageName": "English",
+        "countryName": "France",
+        "languageCode": "en",
+        "localeCode": "en-FR"
+    },
+    "en_GB": {
+        "languageName": "English",
+        "countryName": "United Kingdom",
+        "languageCode": "en",
+        "localeCode": "en-GB"
+    },
+    "en_GD": {
+        "languageName": "English",
+        "countryName": "Grenada",
+        "languageCode": "en",
+        "localeCode": "en-GD"
+    },
+    "en_GG": {
+        "languageName": "English",
+        "countryName": "Guernsey",
+        "languageCode": "en",
+        "localeCode": "en-GG"
+    },
+    "en_GH": {
+        "languageName": "English",
+        "countryName": "Ghana",
+        "languageCode": "en",
+        "localeCode": "en-GH"
+    },
+    "en_GI": {
+        "languageName": "English",
+        "countryName": "Gibraltar",
+        "languageCode": "en",
+        "localeCode": "en-GI"
+    },
+    "en_GM": {
+        "languageName": "English",
+        "countryName": "Gambia",
+        "languageCode": "en",
+        "localeCode": "en-GM"
+    },
+    "en_GS": {
+        "languageName": "English",
+        "countryName": "South Georgia & South Sandwich Islands",
+        "languageCode": "en",
+        "localeCode": "en-GS"
+    },
+    "en_GU": {
+        "languageName": "English",
+        "countryName": "Guam",
+        "languageCode": "en",
+        "localeCode": "en-GU"
+    },
+    "en_GY": {
+        "languageName": "English",
+        "countryName": "Guyana",
+        "languageCode": "en",
+        "localeCode": "en-GY"
+    },
+    "en_HK": {
+        "languageName": "English",
+        "countryName": "Hong Kong SAR China",
+        "languageCode": "en",
+        "localeCode": "en-HK"
+    },
+    "en_HU": {
+        "languageName": "English",
+        "countryName": "Hungary",
+        "languageCode": "en",
+        "localeCode": "en-HU"
+    },
+    "en_ID": {
+        "languageName": "English",
+        "countryName": "Indonesia",
+        "languageCode": "en",
+        "localeCode": "en-ID"
+    },
+    "en_IE": {
+        "languageName": "English",
+        "countryName": "Ireland",
+        "languageCode": "en",
+        "localeCode": "en-IE"
+    },
+    "en_IL": {
+        "languageName": "English",
+        "countryName": "Israel",
+        "languageCode": "en",
+        "localeCode": "en-IL"
+    },
+    "en_IM": {
+        "languageName": "English",
+        "countryName": "Isle of Man",
+        "languageCode": "en",
+        "localeCode": "en-IM"
+    },
+    "en_IN": {
+        "languageName": "English",
+        "countryName": "India",
+        "languageCode": "en",
+        "localeCode": "en-IN"
+    },
+    "en_IO": {
+        "languageName": "English",
+        "countryName": "British Indian Ocean Territory",
+        "languageCode": "en",
+        "localeCode": "en-IO"
+    },
+    "en_IT": {
+        "languageName": "English",
+        "countryName": "Italy",
+        "languageCode": "en",
+        "localeCode": "en-IT"
+    },
+    "en_JE": {
+        "languageName": "English",
+        "countryName": "Jersey",
+        "languageCode": "en",
+        "localeCode": "en-JE"
+    },
+    "en_JM": {
+        "languageName": "English",
+        "countryName": "Jamaica",
+        "languageCode": "en",
+        "localeCode": "en-JM"
+    },
+    "en_KE": {
+        "languageName": "English",
+        "countryName": "Kenya",
+        "languageCode": "en",
+        "localeCode": "en-KE"
+    },
+    "en_KI": {
+        "languageName": "English",
+        "countryName": "Kiribati",
+        "languageCode": "en",
+        "localeCode": "en-KI"
+    },
+    "en_KN": {
+        "languageName": "English",
+        "countryName": "St. Kitts & Nevis",
+        "languageCode": "en",
+        "localeCode": "en-KN"
+    },
+    "en_KY": {
+        "languageName": "English",
+        "countryName": "Cayman Islands",
+        "languageCode": "en",
+        "localeCode": "en-KY"
+    },
+    "en_LC": {
+        "languageName": "English",
+        "countryName": "St. Lucia",
+        "languageCode": "en",
+        "localeCode": "en-LC"
+    },
+    "en_LR": {
+        "languageName": "English",
+        "countryName": "Liberia",
+        "languageCode": "en",
+        "localeCode": "en-LR"
+    },
+    "en_LS": {
+        "languageName": "English",
+        "countryName": "Lesotho",
+        "languageCode": "en",
+        "localeCode": "en-LS"
+    },
+    "en_MG": {
+        "languageName": "English",
+        "countryName": "Madagascar",
+        "languageCode": "en",
+        "localeCode": "en-MG"
+    },
+    "en_MH": {
+        "languageName": "English",
+        "countryName": "Marshall Islands",
+        "languageCode": "en",
+        "localeCode": "en-MH"
+    },
+    "en_MO": {
+        "languageName": "English",
+        "countryName": "Macao SAR China",
+        "languageCode": "en",
+        "localeCode": "en-MO"
+    },
+    "en_MP": {
+        "languageName": "English",
+        "countryName": "Northern Mariana Islands",
+        "languageCode": "en",
+        "localeCode": "en-MP"
+    },
+    "en_MS": {
+        "languageName": "English",
+        "countryName": "Montserrat",
+        "languageCode": "en",
+        "localeCode": "en-MS"
+    },
+    "en_MT": {
+        "languageName": "English",
+        "countryName": "Malta",
+        "languageCode": "en",
+        "localeCode": "en-MT"
+    },
+    "en_MU": {
+        "languageName": "English",
+        "countryName": "Mauritius",
+        "languageCode": "en",
+        "localeCode": "en-MU"
+    },
+    "en_MV": {
+        "languageName": "English",
+        "countryName": "Maldives",
+        "languageCode": "en",
+        "localeCode": "en-MV"
+    },
+    "en_MW": {
+        "languageName": "English",
+        "countryName": "Malawi",
+        "languageCode": "en",
+        "localeCode": "en-MW"
+    },
+    "en_MY": {
+        "languageName": "English",
+        "countryName": "Malaysia",
+        "languageCode": "en",
+        "localeCode": "en-MY"
+    },
+    "en_NA": {
+        "languageName": "English",
+        "countryName": "Namibia",
+        "languageCode": "en",
+        "localeCode": "en-NA"
+    },
+    "en_NF": {
+        "languageName": "English",
+        "countryName": "Norfolk Island",
+        "languageCode": "en",
+        "localeCode": "en-NF"
+    },
+    "en_NG": {
+        "languageName": "English",
+        "countryName": "Nigeria",
+        "languageCode": "en",
+        "localeCode": "en-NG"
+    },
+    "en_NL": {
+        "languageName": "English",
+        "countryName": "Netherlands",
+        "languageCode": "en",
+        "localeCode": "en-NL"
+    },
+    "en_NO": {
+        "languageName": "English",
+        "countryName": "Norway",
+        "languageCode": "en",
+        "localeCode": "en-NO"
+    },
+    "en_NR": {
+        "languageName": "English",
+        "countryName": "Nauru",
+        "languageCode": "en",
+        "localeCode": "en-NR"
+    },
+    "en_NU": {
+        "languageName": "English",
+        "countryName": "Niue",
+        "languageCode": "en",
+        "localeCode": "en-NU"
+    },
+    "en_NZ": {
+        "languageName": "English",
+        "countryName": "New Zealand",
+        "languageCode": "en",
+        "localeCode": "en-NZ"
+    },
+    "en_PG": {
+        "languageName": "English",
+        "countryName": "Papua New Guinea",
+        "languageCode": "en",
+        "localeCode": "en-PG"
+    },
+    "en_PH": {
+        "languageName": "English",
+        "countryName": "Philippines",
+        "languageCode": "en",
+        "localeCode": "en-PH"
+    },
+    "en_PK": {
+        "languageName": "English",
+        "countryName": "Pakistan",
+        "languageCode": "en",
+        "localeCode": "en-PK"
+    },
+    "en_PL": {
+        "languageName": "English",
+        "countryName": "Poland",
+        "languageCode": "en",
+        "localeCode": "en-PL"
+    },
+    "en_PN": {
+        "languageName": "English",
+        "countryName": "Pitcairn Islands",
+        "languageCode": "en",
+        "localeCode": "en-PN"
+    },
+    "en_PR": {
+        "languageName": "English",
+        "countryName": "Puerto Rico",
+        "languageCode": "en",
+        "localeCode": "en-PR"
+    },
+    "en_PT": {
+        "languageName": "English",
+        "countryName": "Portugal",
+        "languageCode": "en",
+        "localeCode": "en-PT"
+    },
+    "en_PW": {
+        "languageName": "English",
+        "countryName": "Palau",
+        "languageCode": "en",
+        "localeCode": "en-PW"
+    },
+    "en_RO": {
+        "languageName": "English",
+        "countryName": "Romania",
+        "languageCode": "en",
+        "localeCode": "en-RO"
+    },
+    "en_RW": {
+        "languageName": "English",
+        "countryName": "Rwanda",
+        "languageCode": "en",
+        "localeCode": "en-RW"
+    },
+    "en_SB": {
+        "languageName": "English",
+        "countryName": "Solomon Islands",
+        "languageCode": "en",
+        "localeCode": "en-SB"
+    },
+    "en_SC": {
+        "languageName": "English",
+        "countryName": "Seychelles",
+        "languageCode": "en",
+        "localeCode": "en-SC"
+    },
+    "en_SD": {
+        "languageName": "English",
+        "countryName": "Sudan",
+        "languageCode": "en",
+        "localeCode": "en-SD"
+    },
+    "en_SE": {
+        "languageName": "English",
+        "countryName": "Sweden",
+        "languageCode": "en",
+        "localeCode": "en-SE"
+    },
+    "en_SG": {
+        "languageName": "English",
+        "countryName": "Singapore",
+        "languageCode": "en",
+        "localeCode": "en-SG"
+    },
+    "en_SH": {
+        "languageName": "English",
+        "countryName": "St. Helena",
+        "languageCode": "en",
+        "localeCode": "en-SH"
+    },
+    "en_SI": {
+        "languageName": "English",
+        "countryName": "Slovenia",
+        "languageCode": "en",
+        "localeCode": "en-SI"
+    },
+    "en_SK": {
+        "languageName": "English",
+        "countryName": "Slovakia",
+        "languageCode": "en",
+        "localeCode": "en-SK"
+    },
+    "en_SL": {
+        "languageName": "English",
+        "countryName": "Sierra Leone",
+        "languageCode": "en",
+        "localeCode": "en-SL"
+    },
+    "en_SS": {
+        "languageName": "English",
+        "countryName": "South Sudan",
+        "languageCode": "en",
+        "localeCode": "en-SS"
+    },
+    "en_SX": {
+        "languageName": "English",
+        "countryName": "Sint Maarten",
+        "languageCode": "en",
+        "localeCode": "en-SX"
+    },
+    "en_SZ": {
+        "languageName": "English",
+        "countryName": "Eswatini",
+        "languageCode": "en",
+        "localeCode": "en-SZ"
+    },
+    "en_TC": {
+        "languageName": "English",
+        "countryName": "Turks & Caicos Islands",
+        "languageCode": "en",
+        "localeCode": "en-TC"
+    },
+    "en_TK": {
+        "languageName": "English",
+        "countryName": "Tokelau",
+        "languageCode": "en",
+        "localeCode": "en-TK"
+    },
+    "en_TO": {
+        "languageName": "English",
+        "countryName": "Tonga",
+        "languageCode": "en",
+        "localeCode": "en-TO"
+    },
+    "en_TT": {
+        "languageName": "English",
+        "countryName": "Trinidad & Tobago",
+        "languageCode": "en",
+        "localeCode": "en-TT"
+    },
+    "en_TV": {
+        "languageName": "English",
+        "countryName": "Tuvalu",
+        "languageCode": "en",
+        "localeCode": "en-TV"
+    },
+    "en_TZ": {
+        "languageName": "English",
+        "countryName": "Tanzania",
+        "languageCode": "en",
+        "localeCode": "en-TZ"
+    },
+    "en_UG": {
+        "languageName": "English",
+        "countryName": "Uganda",
+        "languageCode": "en",
+        "localeCode": "en-UG"
+    },
+    "en_UM": {
+        "languageName": "English",
+        "countryName": "U.S. Outlying Islands",
+        "languageCode": "en",
+        "localeCode": "en-UM"
+    },
+    "en_US": {
+        "languageName": "English",
+        "countryName": "United States",
+        "languageCode": "en",
+        "localeCode": "en-US"
+    },
+    "en_VC": {
+        "languageName": "English",
+        "countryName": "St. Vincent & Grenadines",
+        "languageCode": "en",
+        "localeCode": "en-VC"
+    },
+    "en_VG": {
+        "languageName": "English",
+        "countryName": "British Virgin Islands",
+        "languageCode": "en",
+        "localeCode": "en-VG"
+    },
+    "en_VI": {
+        "languageName": "English",
+        "countryName": "U.S. Virgin Islands",
+        "languageCode": "en",
+        "localeCode": "en-VI"
+    },
+    "en_VU": {
+        "languageName": "English",
+        "countryName": "Vanuatu",
+        "languageCode": "en",
+        "localeCode": "en-VU"
+    },
+    "en_WS": {
+        "languageName": "English",
+        "countryName": "Samoa",
+        "languageCode": "en",
+        "localeCode": "en-WS"
+    },
+    "en_ZA": {
+        "languageName": "English",
+        "countryName": "South Africa",
+        "languageCode": "en",
+        "localeCode": "en-ZA"
+    },
+    "en_ZM": {
+        "languageName": "English",
+        "countryName": "Zambia",
+        "languageCode": "en",
+        "localeCode": "en-ZM"
+    },
+    "en_ZW": {
+        "languageName": "English",
+        "countryName": "Zimbabwe",
+        "languageCode": "en",
+        "localeCode": "en-ZW"
+    },
+    "es_AR": {
+        "languageName": "Spanish",
+        "countryName": "Argentina",
+        "languageCode": "es",
+        "localeCode": "es-AR"
+    },
+    "es_BO": {
+        "languageName": "Spanish",
+        "countryName": "Bolivia",
+        "languageCode": "es",
+        "localeCode": "es-BO"
+    },
+    "es_BR": {
+        "languageName": "Spanish",
+        "countryName": "Brazil",
+        "languageCode": "es",
+        "localeCode": "es-BR"
+    },
+    "es_BZ": {
+        "languageName": "Spanish",
+        "countryName": "Belize",
+        "languageCode": "es",
+        "localeCode": "es-BZ"
+    },
+    "es_CL": {
+        "languageName": "Spanish",
+        "countryName": "Chile",
+        "languageCode": "es",
+        "localeCode": "es-CL"
+    },
+    "es_CO": {
+        "languageName": "Spanish",
+        "countryName": "Colombia",
+        "languageCode": "es",
+        "localeCode": "es-CO"
+    },
+    "es_CR": {
+        "languageName": "Spanish",
+        "countryName": "Costa Rica",
+        "languageCode": "es",
+        "localeCode": "es-CR"
+    },
+    "es_CU": {
+        "languageName": "Spanish",
+        "countryName": "Cuba",
+        "languageCode": "es",
+        "localeCode": "es-CU"
+    },
+    "es_DO": {
+        "languageName": "Spanish",
+        "countryName": "Dominican Republic",
+        "languageCode": "es",
+        "localeCode": "es-DO"
+    },
+    "es_EC": {
+        "languageName": "Spanish",
+        "countryName": "Ecuador",
+        "languageCode": "es",
+        "localeCode": "es-EC"
+    },
+    "es_ES": {
+        "languageName": "Spanish",
+        "countryName": "Spain",
+        "languageCode": "es",
+        "localeCode": "es-ES"
+    },
+    "es_GQ": {
+        "languageName": "Spanish",
+        "countryName": "Equatorial Guinea",
+        "languageCode": "es",
+        "localeCode": "es-GQ"
+    },
+    "es_GT": {
+        "languageName": "Spanish",
+        "countryName": "Guatemala",
+        "languageCode": "es",
+        "localeCode": "es-GT"
+    },
+    "es_HN": {
+        "languageName": "Spanish",
+        "countryName": "Honduras",
+        "languageCode": "es",
+        "localeCode": "es-HN"
+    },
+    "es_MX": {
+        "languageName": "Spanish",
+        "countryName": "Mexico",
+        "languageCode": "es",
+        "localeCode": "es-MX"
+    },
+    "es_NI": {
+        "languageName": "Spanish",
+        "countryName": "Nicaragua",
+        "languageCode": "es",
+        "localeCode": "es-NI"
+    },
+    "es_PA": {
+        "languageName": "Spanish",
+        "countryName": "Panama",
+        "languageCode": "es",
+        "localeCode": "es-PA"
+    },
+    "es_PE": {
+        "languageName": "Spanish",
+        "countryName": "Peru",
+        "languageCode": "es",
+        "localeCode": "es-PE"
+    },
+    "es_PH": {
+        "languageName": "Spanish",
+        "countryName": "Philippines",
+        "languageCode": "es",
+        "localeCode": "es-PH"
+    },
+    "es_PR": {
+        "languageName": "Spanish",
+        "countryName": "Puerto Rico",
+        "languageCode": "es",
+        "localeCode": "es-PR"
+    },
+    "es_PY": {
+        "languageName": "Spanish",
+        "countryName": "Paraguay",
+        "languageCode": "es",
+        "localeCode": "es-PY"
+    },
+    "es_SV": {
+        "languageName": "Spanish",
+        "countryName": "El Salvador",
+        "languageCode": "es",
+        "localeCode": "es-SV"
+    },
+    "es_US": {
+        "languageName": "Spanish",
+        "countryName": "United States",
+        "languageCode": "es",
+        "localeCode": "es-US"
+    },
+    "es_UY": {
+        "languageName": "Spanish",
+        "countryName": "Uruguay",
+        "languageCode": "es",
+        "localeCode": "es-UY"
+    },
+    "es_VE": {
+        "languageName": "Spanish",
+        "countryName": "Venezuela",
+        "languageCode": "es",
+        "localeCode": "es-VE"
+    },
+    "et_EE": {
+        "languageName": "Estonian",
+        "countryName": "Estonia",
+        "languageCode": "et",
+        "localeCode": "et-EE"
+    },
+    "eu_ES": {
+        "languageName": "Basque",
+        "countryName": "Spain",
+        "languageCode": "eu",
+        "localeCode": "eu-ES"
+    },
+    "fa_AF": {
+        "languageName": "Persian",
+        "countryName": "Afghanistan",
+        "languageCode": "fa",
+        "localeCode": "fa-AF"
+    },
+    "fa_IR": {
+        "languageName": "Persian",
+        "countryName": "Iran",
+        "languageCode": "fa",
+        "localeCode": "fa-IR"
+    },
+    "ff_CM": {
+        "languageName": "Fula",
+        "countryName": "Cameroon",
+        "languageCode": "ff",
+        "localeCode": "ff-CM"
+    },
+    "ff_GN": {
+        "languageName": "Fula",
+        "countryName": "Guinea",
+        "languageCode": "ff",
+        "localeCode": "ff-GN"
+    },
+    "ff_MR": {
+        "languageName": "Fula",
+        "countryName": "Mauritania",
+        "languageCode": "ff",
+        "localeCode": "ff-MR"
+    },
+    "ff_SN": {
+        "languageName": "Fula",
+        "countryName": "Senegal",
+        "languageCode": "ff",
+        "localeCode": "ff-SN"
+    },
+    "fi_FI": {
+        "languageName": "Finnish",
+        "countryName": "Finland",
+        "languageCode": "fi",
+        "localeCode": "fi-FI"
+    },
+    "fo_DK": {
+        "languageName": "Faroese",
+        "countryName": "Denmark",
+        "languageCode": "fo",
+        "localeCode": "fo-DK"
+    },
+    "fo_FO": {
+        "languageName": "Faroese",
+        "countryName": "Faroe Islands",
+        "languageCode": "fo",
+        "localeCode": "fo-FO"
+    },
+    "fr_BE": {
+        "languageName": "French",
+        "countryName": "Belgium",
+        "languageCode": "fr",
+        "localeCode": "fr-BE"
+    },
+    "fr_BF": {
+        "languageName": "French",
+        "countryName": "Burkina Faso",
+        "languageCode": "fr",
+        "localeCode": "fr-BF"
+    },
+    "fr_BI": {
+        "languageName": "French",
+        "countryName": "Burundi",
+        "languageCode": "fr",
+        "localeCode": "fr-BI"
+    },
+    "fr_BJ": {
+        "languageName": "French",
+        "countryName": "Benin",
+        "languageCode": "fr",
+        "localeCode": "fr-BJ"
+    },
+    "fr_BL": {
+        "languageName": "French",
+        "countryName": "St. Barthélemy",
+        "languageCode": "fr",
+        "localeCode": "fr-BL"
+    },
+    "fr_CA": {
+        "languageName": "French",
+        "countryName": "Canada",
+        "languageCode": "fr",
+        "localeCode": "fr-CA"
+    },
+    "fr_CD": {
+        "languageName": "French",
+        "countryName": "Congo - Kinshasa",
+        "languageCode": "fr",
+        "localeCode": "fr-CD"
+    },
+    "fr_CF": {
+        "languageName": "French",
+        "countryName": "Central African Republic",
+        "languageCode": "fr",
+        "localeCode": "fr-CF"
+    },
+    "fr_CG": {
+        "languageName": "French",
+        "countryName": "Congo - Brazzaville",
+        "languageCode": "fr",
+        "localeCode": "fr-CG"
+    },
+    "fr_CH": {
+        "languageName": "French",
+        "countryName": "Switzerland",
+        "languageCode": "fr",
+        "localeCode": "fr-CH"
+    },
+    "fr_CI": {
+        "languageName": "French",
+        "countryName": "Côte d’Ivoire",
+        "languageCode": "fr",
+        "localeCode": "fr-CI"
+    },
+    "fr_CM": {
+        "languageName": "French",
+        "countryName": "Cameroon",
+        "languageCode": "fr",
+        "localeCode": "fr-CM"
+    },
+    "fr_DJ": {
+        "languageName": "French",
+        "countryName": "Djibouti",
+        "languageCode": "fr",
+        "localeCode": "fr-DJ"
+    },
+    "fr_DZ": {
+        "languageName": "French",
+        "countryName": "Algeria",
+        "languageCode": "fr",
+        "localeCode": "fr-DZ"
+    },
+    "fr_FR": {
+        "languageName": "French",
+        "countryName": "France",
+        "languageCode": "fr",
+        "localeCode": "fr-FR"
+    },
+    "fr_GA": {
+        "languageName": "French",
+        "countryName": "Gabon",
+        "languageCode": "fr",
+        "localeCode": "fr-GA"
+    },
+    "fr_GF": {
+        "languageName": "French",
+        "countryName": "French Guiana",
+        "languageCode": "fr",
+        "localeCode": "fr-GF"
+    },
+    "fr_GN": {
+        "languageName": "French",
+        "countryName": "Guinea",
+        "languageCode": "fr",
+        "localeCode": "fr-GN"
+    },
+    "fr_GP": {
+        "languageName": "French",
+        "countryName": "Guadeloupe",
+        "languageCode": "fr",
+        "localeCode": "fr-GP"
+    },
+    "fr_GQ": {
+        "languageName": "French",
+        "countryName": "Equatorial Guinea",
+        "languageCode": "fr",
+        "localeCode": "fr-GQ"
+    },
+    "fr_HT": {
+        "languageName": "French",
+        "countryName": "Haiti",
+        "languageCode": "fr",
+        "localeCode": "fr-HT"
+    },
+    "fr_KM": {
+        "languageName": "French",
+        "countryName": "Comoros",
+        "languageCode": "fr",
+        "localeCode": "fr-KM"
+    },
+    "fr_LU": {
+        "languageName": "French",
+        "countryName": "Luxembourg",
+        "languageCode": "fr",
+        "localeCode": "fr-LU"
+    },
+    "fr_MA": {
+        "languageName": "French",
+        "countryName": "Morocco",
+        "languageCode": "fr",
+        "localeCode": "fr-MA"
+    },
+    "fr_MC": {
+        "languageName": "French",
+        "countryName": "Monaco",
+        "languageCode": "fr",
+        "localeCode": "fr-MC"
+    },
+    "fr_MF": {
+        "languageName": "French",
+        "countryName": "St. Martin",
+        "languageCode": "fr",
+        "localeCode": "fr-MF"
+    },
+    "fr_MG": {
+        "languageName": "French",
+        "countryName": "Madagascar",
+        "languageCode": "fr",
+        "localeCode": "fr-MG"
+    },
+    "fr_ML": {
+        "languageName": "French",
+        "countryName": "Mali",
+        "languageCode": "fr",
+        "localeCode": "fr-ML"
+    },
+    "fr_MQ": {
+        "languageName": "French",
+        "countryName": "Martinique",
+        "languageCode": "fr",
+        "localeCode": "fr-MQ"
+    },
+    "fr_MR": {
+        "languageName": "French",
+        "countryName": "Mauritania",
+        "languageCode": "fr",
+        "localeCode": "fr-MR"
+    },
+    "fr_MU": {
+        "languageName": "French",
+        "countryName": "Mauritius",
+        "languageCode": "fr",
+        "localeCode": "fr-MU"
+    },
+    "fr_NC": {
+        "languageName": "French",
+        "countryName": "New Caledonia",
+        "languageCode": "fr",
+        "localeCode": "fr-NC"
+    },
+    "fr_NE": {
+        "languageName": "French",
+        "countryName": "Niger",
+        "languageCode": "fr",
+        "localeCode": "fr-NE"
+    },
+    "fr_PF": {
+        "languageName": "French",
+        "countryName": "French Polynesia",
+        "languageCode": "fr",
+        "localeCode": "fr-PF"
+    },
+    "fr_PM": {
+        "languageName": "French",
+        "countryName": "St. Pierre & Miquelon",
+        "languageCode": "fr",
+        "localeCode": "fr-PM"
+    },
+    "fr_RE": {
+        "languageName": "French",
+        "countryName": "Réunion",
+        "languageCode": "fr",
+        "localeCode": "fr-RE"
+    },
+    "fr_RW": {
+        "languageName": "French",
+        "countryName": "Rwanda",
+        "languageCode": "fr",
+        "localeCode": "fr-RW"
+    },
+    "fr_SC": {
+        "languageName": "French",
+        "countryName": "Seychelles",
+        "languageCode": "fr",
+        "localeCode": "fr-SC"
+    },
+    "fr_SN": {
+        "languageName": "French",
+        "countryName": "Senegal",
+        "languageCode": "fr",
+        "localeCode": "fr-SN"
+    },
+    "fr_SY": {
+        "languageName": "French",
+        "countryName": "Syria",
+        "languageCode": "fr",
+        "localeCode": "fr-SY"
+    },
+    "fr_TD": {
+        "languageName": "French",
+        "countryName": "Chad",
+        "languageCode": "fr",
+        "localeCode": "fr-TD"
+    },
+    "fr_TG": {
+        "languageName": "French",
+        "countryName": "Togo",
+        "languageCode": "fr",
+        "localeCode": "fr-TG"
+    },
+    "fr_TN": {
+        "languageName": "French",
+        "countryName": "Tunisia",
+        "languageCode": "fr",
+        "localeCode": "fr-TN"
+    },
+    "fr_VU": {
+        "languageName": "French",
+        "countryName": "Vanuatu",
+        "languageCode": "fr",
+        "localeCode": "fr-VU"
+    },
+    "fr_WF": {
+        "languageName": "French",
+        "countryName": "Wallis & Futuna",
+        "languageCode": "fr",
+        "localeCode": "fr-WF"
+    },
+    "fr_YT": {
+        "languageName": "French",
+        "countryName": "Mayotte",
+        "languageCode": "fr",
+        "localeCode": "fr-YT"
+    },
+    "fy_NL": {
+        "languageName": "Western Frisian",
+        "countryName": "Netherlands",
+        "languageCode": "fy",
+        "localeCode": "fy-NL"
+    },
+    "ga_GB": {
+        "languageName": "Irish",
+        "countryName": "United Kingdom",
+        "languageCode": "ga",
+        "localeCode": "ga-GB"
+    },
+    "ga_IE": {
+        "languageName": "Irish",
+        "countryName": "Ireland",
+        "languageCode": "ga",
+        "localeCode": "ga-IE"
+    },
+    "gd_GB": {
+        "languageName": "Scottish Gaelic",
+        "countryName": "United Kingdom",
+        "languageCode": "gd",
+        "localeCode": "gd-GB"
+    },
+    "gl_ES": {
+        "languageName": "Galician",
+        "countryName": "Spain",
+        "languageCode": "gl",
+        "localeCode": "gl-ES"
+    },
+    "gu_IN": {
+        "languageName": "Gujarati",
+        "countryName": "India",
+        "languageCode": "gu",
+        "localeCode": "gu-IN"
+    },
+    "gv_IM": {
+        "languageName": "Manx",
+        "countryName": "Isle of Man",
+        "languageCode": "gv",
+        "localeCode": "gv-IM"
+    },
+    "ha_GH": {
+        "languageName": "Hausa",
+        "countryName": "Ghana",
+        "languageCode": "ha",
+        "localeCode": "ha-GH"
+    },
+    "ha_NE": {
+        "languageName": "Hausa",
+        "countryName": "Niger",
+        "languageCode": "ha",
+        "localeCode": "ha-NE"
+    },
+    "ha_NG": {
+        "languageName": "Hausa",
+        "countryName": "Nigeria",
+        "languageCode": "ha",
+        "localeCode": "ha-NG"
+    },
+    "he_IL": {
+        "languageName": "Hebrew",
+        "countryName": "Israel",
+        "languageCode": "he",
+        "localeCode": "he-IL"
+    },
+    "hi_IN": {
+        "languageName": "Hindi",
+        "countryName": "India",
+        "languageCode": "hi",
+        "localeCode": "hi-IN"
+    },
+    "hr_BA": {
+        "languageName": "Croatian",
+        "countryName": "Bosnia & Herzegovina",
+        "languageCode": "hr",
+        "localeCode": "hr-BA"
+    },
+    "hr_HR": {
+        "languageName": "Croatian",
+        "countryName": "Croatia",
+        "languageCode": "hr",
+        "localeCode": "hr-HR"
+    },
+    "hu_HU": {
+        "languageName": "Hungarian",
+        "countryName": "Hungary",
+        "languageCode": "hu",
+        "localeCode": "hu-HU"
+    },
+    "hy_AM": {
+        "languageName": "Armenian",
+        "countryName": "Armenia",
+        "languageCode": "hy",
+        "localeCode": "hy-AM"
+    },
+    "id_ID": {
+        "languageName": "Indonesian",
+        "countryName": "Indonesia",
+        "languageCode": "id",
+        "localeCode": "id-ID"
+    },
+    "ie_EE": {
+        "languageName": "Interlingue",
+        "countryName": "Estonia",
+        "languageCode": "ie",
+        "localeCode": "ie-EE"
+    },
+    "ig_NG": {
+        "languageName": "Igbo",
+        "countryName": "Nigeria",
+        "languageCode": "ig",
+        "localeCode": "ig-NG"
+    },
+    "ii_CN": {
+        "languageName": "Sichuan Yi",
+        "countryName": "China",
+        "languageCode": "ii",
+        "localeCode": "ii-CN"
+    },
+    "is_IS": {
+        "languageName": "Icelandic",
+        "countryName": "Iceland",
+        "languageCode": "is",
+        "localeCode": "is-IS"
+    },
+    "it_CH": {
+        "languageName": "Italian",
+        "countryName": "Switzerland",
+        "languageCode": "it",
+        "localeCode": "it-CH"
+    },
+    "it_IT": {
+        "languageName": "Italian",
+        "countryName": "Italy",
+        "languageCode": "it",
+        "localeCode": "it-IT"
+    },
+    "it_SM": {
+        "languageName": "Italian",
+        "countryName": "San Marino",
+        "languageCode": "it",
+        "localeCode": "it-SM"
+    },
+    "it_VA": {
+        "languageName": "Italian",
+        "countryName": "Vatican City",
+        "languageCode": "it",
+        "localeCode": "it-VA"
+    },
+    "ja_JP": {
+        "languageName": "Japanese",
+        "countryName": "Japan",
+        "languageCode": "ja",
+        "localeCode": "ja-JP"
+    },
+    "jv_ID": {
+        "languageName": "Javanese",
+        "countryName": "Indonesia",
+        "languageCode": "jv",
+        "localeCode": "jv-ID"
+    },
+    "ka_GE": {
+        "languageName": "Georgian",
+        "countryName": "Georgia",
+        "languageCode": "ka",
+        "localeCode": "ka-GE"
+    },
+    "ki_KE": {
+        "languageName": "Kikuyu",
+        "countryName": "Kenya",
+        "languageCode": "ki",
+        "localeCode": "ki-KE"
+    },
+    "kk_KZ": {
+        "languageName": "Kazakh",
+        "countryName": "Kazakhstan",
+        "languageCode": "kk",
+        "localeCode": "kk-KZ"
+    },
+    "kl_GL": {
+        "languageName": "Kalaallisut",
+        "countryName": "Greenland",
+        "languageCode": "kl",
+        "localeCode": "kl-GL"
+    },
+    "km_KH": {
+        "languageName": "Khmer",
+        "countryName": "Cambodia",
+        "languageCode": "km",
+        "localeCode": "km-KH"
+    },
+    "kn_IN": {
+        "languageName": "Kannada",
+        "countryName": "India",
+        "languageCode": "kn",
+        "localeCode": "kn-IN"
+    },
+    "ko_CN": {
+        "languageName": "Korean",
+        "countryName": "China",
+        "languageCode": "ko",
+        "localeCode": "ko-CN"
+    },
+    "ko_KP": {
+        "languageName": "Korean",
+        "countryName": "North Korea",
+        "languageCode": "ko",
+        "localeCode": "ko-KP"
+    },
+    "ko_KR": {
+        "languageName": "Korean",
+        "countryName": "South Korea",
+        "languageCode": "ko",
+        "localeCode": "ko-KR"
+    },
+    "ks_IN": {
+        "languageName": "Kashmiri",
+        "countryName": "India",
+        "languageCode": "ks",
+        "localeCode": "ks-IN"
+    },
+    "ku_TR": {
+        "languageName": "Kurdish",
+        "countryName": "Türkiye",
+        "languageCode": "ku",
+        "localeCode": "ku-TR"
+    },
+    "kw_GB": {
+        "languageName": "Cornish",
+        "countryName": "United Kingdom",
+        "languageCode": "kw",
+        "localeCode": "kw-GB"
+    },
+    "ky_KG": {
+        "languageName": "Kyrgyz",
+        "countryName": "Kyrgyzstan",
+        "languageCode": "ky",
+        "localeCode": "ky-KG"
+    },
+    "lb_LU": {
+        "languageName": "Luxembourgish",
+        "countryName": "Luxembourg",
+        "languageCode": "lb",
+        "localeCode": "lb-LU"
+    },
+    "lg_UG": {
+        "languageName": "Ganda",
+        "countryName": "Uganda",
+        "languageCode": "lg",
+        "localeCode": "lg-UG"
+    },
+    "ln_AO": {
+        "languageName": "Lingala",
+        "countryName": "Angola",
+        "languageCode": "ln",
+        "localeCode": "ln-AO"
+    },
+    "ln_CD": {
+        "languageName": "Lingala",
+        "countryName": "Congo - Kinshasa",
+        "languageCode": "ln",
+        "localeCode": "ln-CD"
+    },
+    "ln_CF": {
+        "languageName": "Lingala",
+        "countryName": "Central African Republic",
+        "languageCode": "ln",
+        "localeCode": "ln-CF"
+    },
+    "ln_CG": {
+        "languageName": "Lingala",
+        "countryName": "Congo - Brazzaville",
+        "languageCode": "ln",
+        "localeCode": "ln-CG"
+    },
+    "lo_LA": {
+        "languageName": "Lao",
+        "countryName": "Laos",
+        "languageCode": "lo",
+        "localeCode": "lo-LA"
+    },
+    "lt_LT": {
+        "languageName": "Lithuanian",
+        "countryName": "Lithuania",
+        "languageCode": "lt",
+        "localeCode": "lt-LT"
+    },
+    "lu_CD": {
+        "languageName": "Luba-Katanga",
+        "countryName": "Congo - Kinshasa",
+        "languageCode": "lu",
+        "localeCode": "lu-CD"
+    },
+    "lv_LV": {
+        "languageName": "Latvian",
+        "countryName": "Latvia",
+        "languageCode": "lv",
+        "localeCode": "lv-LV"
+    },
+    "mg_MG": {
+        "languageName": "Malagasy",
+        "countryName": "Madagascar",
+        "languageCode": "mg",
+        "localeCode": "mg-MG"
+    },
+    "mi_NZ": {
+        "languageName": "Māori",
+        "countryName": "New Zealand",
+        "languageCode": "mi",
+        "localeCode": "mi-NZ"
+    },
+    "mk_MK": {
+        "languageName": "Macedonian",
+        "countryName": "North Macedonia",
+        "languageCode": "mk",
+        "localeCode": "mk-MK"
+    },
+    "ml_IN": {
+        "languageName": "Malayalam",
+        "countryName": "India",
+        "languageCode": "ml",
+        "localeCode": "ml-IN"
+    },
+    "mn_MN": {
+        "languageName": "Mongolian",
+        "countryName": "Mongolia",
+        "languageCode": "mn",
+        "localeCode": "mn-MN"
+    },
+    "mr_IN": {
+        "languageName": "Marathi",
+        "countryName": "India",
+        "languageCode": "mr",
+        "localeCode": "mr-IN"
+    },
+    "ms_BN": {
+        "languageName": "Malay",
+        "countryName": "Brunei",
+        "languageCode": "ms",
+        "localeCode": "ms-BN"
+    },
+    "ms_ID": {
+        "languageName": "Malay",
+        "countryName": "Indonesia",
+        "languageCode": "ms",
+        "localeCode": "ms-ID"
+    },
+    "ms_MY": {
+        "languageName": "Malay",
+        "countryName": "Malaysia",
+        "languageCode": "ms",
+        "localeCode": "ms-MY"
+    },
+    "ms_SG": {
+        "languageName": "Malay",
+        "countryName": "Singapore",
+        "languageCode": "ms",
+        "localeCode": "ms-SG"
+    },
+    "mt_MT": {
+        "languageName": "Maltese",
+        "countryName": "Malta",
+        "languageCode": "mt",
+        "localeCode": "mt-MT"
+    },
+    "my_MM": {
+        "languageName": "Burmese",
+        "countryName": "Myanmar [Burma]",
+        "languageCode": "my",
+        "localeCode": "my-MM"
+    },
+    "nb_NO": {
+        "languageName": "Norwegian Bokmål",
+        "countryName": "Norway",
+        "languageCode": "nb",
+        "localeCode": "nb-NO"
+    },
+    "nb_SJ": {
+        "languageName": "Norwegian Bokmål",
+        "countryName": "Svalbard & Jan Mayen",
+        "languageCode": "nb",
+        "localeCode": "nb-SJ"
+    },
+    "nd_ZW": {
+        "languageName": "North Ndebele",
+        "countryName": "Zimbabwe",
+        "languageCode": "nd",
+        "localeCode": "nd-ZW"
+    },
+    "ne_IN": {
+        "languageName": "Nepali",
+        "countryName": "India",
+        "languageCode": "ne",
+        "localeCode": "ne-IN"
+    },
+    "ne_NP": {
+        "languageName": "Nepali",
+        "countryName": "Nepal",
+        "languageCode": "ne",
+        "localeCode": "ne-NP"
+    },
+    "nl_AW": {
+        "languageName": "Dutch",
+        "countryName": "Aruba",
+        "languageCode": "nl",
+        "localeCode": "nl-AW"
+    },
+    "nl_BE": {
+        "languageName": "Dutch",
+        "countryName": "Belgium",
+        "languageCode": "nl",
+        "localeCode": "nl-BE"
+    },
+    "nl_BQ": {
+        "languageName": "Dutch",
+        "countryName": "Caribbean Netherlands",
+        "languageCode": "nl",
+        "localeCode": "nl-BQ"
+    },
+    "nl_CW": {
+        "languageName": "Dutch",
+        "countryName": "Curaçao",
+        "languageCode": "nl",
+        "localeCode": "nl-CW"
+    },
+    "nl_NL": {
+        "languageName": "Dutch",
+        "countryName": "Netherlands",
+        "languageCode": "nl",
+        "localeCode": "nl-NL"
+    },
+    "nl_SR": {
+        "languageName": "Dutch",
+        "countryName": "Suriname",
+        "languageCode": "nl",
+        "localeCode": "nl-SR"
+    },
+    "nl_SX": {
+        "languageName": "Dutch",
+        "countryName": "Sint Maarten",
+        "languageCode": "nl",
+        "localeCode": "nl-SX"
+    },
+    "nn_NO": {
+        "languageName": "Norwegian Nynorsk",
+        "countryName": "Norway",
+        "languageCode": "nn",
+        "localeCode": "nn-NO"
+    },
+    "no_NO": {
+        "languageName": "Norwegian",
+        "countryName": "Norway",
+        "languageCode": "no",
+        "localeCode": "no-NO"
+    },
+    "oc_ES": {
+        "languageName": "Occitan",
+        "countryName": "Spain",
+        "languageCode": "oc",
+        "localeCode": "oc-ES"
+    },
+    "oc_FR": {
+        "languageName": "Occitan",
+        "countryName": "France",
+        "languageCode": "oc",
+        "localeCode": "oc-FR"
+    },
+    "om_ET": {
+        "languageName": "Oromo",
+        "countryName": "Ethiopia",
+        "languageCode": "om",
+        "localeCode": "om-ET"
+    },
+    "om_KE": {
+        "languageName": "Oromo",
+        "countryName": "Kenya",
+        "languageCode": "om",
+        "localeCode": "om-KE"
+    },
+    "or_IN": {
+        "languageName": "Odia",
+        "countryName": "India",
+        "languageCode": "or",
+        "localeCode": "or-IN"
+    },
+    "os_GE": {
+        "languageName": "Ossetic",
+        "countryName": "Georgia",
+        "languageCode": "os",
+        "localeCode": "os-GE"
+    },
+    "os_RU": {
+        "languageName": "Ossetic",
+        "countryName": "Russia",
+        "languageCode": "os",
+        "localeCode": "os-RU"
+    },
+    "pa_IN": {
+        "languageName": "Punjabi",
+        "countryName": "India",
+        "languageCode": "pa",
+        "localeCode": "pa-IN"
+    },
+    "pa_PK": {
+        "languageName": "Punjabi",
+        "countryName": "Pakistan",
+        "languageCode": "pa",
+        "localeCode": "pa-PK"
+    },
+    "pl_PL": {
+        "languageName": "Polish",
+        "countryName": "Poland",
+        "languageCode": "pl",
+        "localeCode": "pl-PL"
+    },
+    "ps_AF": {
+        "languageName": "Pashto",
+        "countryName": "Afghanistan",
+        "languageCode": "ps",
+        "localeCode": "ps-AF"
+    },
+    "ps_PK": {
+        "languageName": "Pashto",
+        "countryName": "Pakistan",
+        "languageCode": "ps",
+        "localeCode": "ps-PK"
+    },
+    "pt_AO": {
+        "languageName": "Portuguese",
+        "countryName": "Angola",
+        "languageCode": "pt",
+        "localeCode": "pt-AO"
+    },
+    "pt_BR": {
+        "languageName": "Portuguese",
+        "countryName": "Brazil",
+        "languageCode": "pt",
+        "localeCode": "pt-BR"
+    },
+    "pt_CH": {
+        "languageName": "Portuguese",
+        "countryName": "Switzerland",
+        "languageCode": "pt",
+        "localeCode": "pt-CH"
+    },
+    "pt_CV": {
+        "languageName": "Portuguese",
+        "countryName": "Cape Verde",
+        "languageCode": "pt",
+        "localeCode": "pt-CV"
+    },
+    "pt_GQ": {
+        "languageName": "Portuguese",
+        "countryName": "Equatorial Guinea",
+        "languageCode": "pt",
+        "localeCode": "pt-GQ"
+    },
+    "pt_GW": {
+        "languageName": "Portuguese",
+        "countryName": "Guinea-Bissau",
+        "languageCode": "pt",
+        "localeCode": "pt-GW"
+    },
+    "pt_LU": {
+        "languageName": "Portuguese",
+        "countryName": "Luxembourg",
+        "languageCode": "pt",
+        "localeCode": "pt-LU"
+    },
+    "pt_MO": {
+        "languageName": "Portuguese",
+        "countryName": "Macao SAR China",
+        "languageCode": "pt",
+        "localeCode": "pt-MO"
+    },
+    "pt_MZ": {
+        "languageName": "Portuguese",
+        "countryName": "Mozambique",
+        "languageCode": "pt",
+        "localeCode": "pt-MZ"
+    },
+    "pt_PT": {
+        "languageName": "Portuguese",
+        "countryName": "Portugal",
+        "languageCode": "pt",
+        "localeCode": "pt-PT"
+    },
+    "pt_ST": {
+        "languageName": "Portuguese",
+        "countryName": "São Tomé & Príncipe",
+        "languageCode": "pt",
+        "localeCode": "pt-ST"
+    },
+    "pt_TL": {
+        "languageName": "Portuguese",
+        "countryName": "Timor-Leste",
+        "languageCode": "pt",
+        "localeCode": "pt-TL"
+    },
+    "qu_BO": {
+        "languageName": "Quechua",
+        "countryName": "Bolivia",
+        "languageCode": "qu",
+        "localeCode": "qu-BO"
+    },
+    "qu_EC": {
+        "languageName": "Quechua",
+        "countryName": "Ecuador",
+        "languageCode": "qu",
+        "localeCode": "qu-EC"
+    },
+    "qu_PE": {
+        "languageName": "Quechua",
+        "countryName": "Peru",
+        "languageCode": "qu",
+        "localeCode": "qu-PE"
+    },
+    "rm_CH": {
+        "languageName": "Romansh",
+        "countryName": "Switzerland",
+        "languageCode": "rm",
+        "localeCode": "rm-CH"
+    },
+    "rn_BI": {
+        "languageName": "Rundi",
+        "countryName": "Burundi",
+        "languageCode": "rn",
+        "localeCode": "rn-BI"
+    },
+    "ro_MD": {
+        "languageName": "Romanian",
+        "countryName": "Moldova",
+        "languageCode": "ro",
+        "localeCode": "ro-MD"
+    },
+    "ro_RO": {
+        "languageName": "Romanian",
+        "countryName": "Romania",
+        "languageCode": "ro",
+        "localeCode": "ro-RO"
+    },
+    "ru_BY": {
+        "languageName": "Russian",
+        "countryName": "Belarus",
+        "languageCode": "ru",
+        "localeCode": "ru-BY"
+    },
+    "ru_KG": {
+        "languageName": "Russian",
+        "countryName": "Kyrgyzstan",
+        "languageCode": "ru",
+        "localeCode": "ru-KG"
+    },
+    "ru_KZ": {
+        "languageName": "Russian",
+        "countryName": "Kazakhstan",
+        "languageCode": "ru",
+        "localeCode": "ru-KZ"
+    },
+    "ru_MD": {
+        "languageName": "Russian",
+        "countryName": "Moldova",
+        "languageCode": "ru",
+        "localeCode": "ru-MD"
+    },
+    "ru_RU": {
+        "languageName": "Russian",
+        "countryName": "Russia",
+        "languageCode": "ru",
+        "localeCode": "ru-RU"
+    },
+    "ru_UA": {
+        "languageName": "Russian",
+        "countryName": "Ukraine",
+        "languageCode": "ru",
+        "localeCode": "ru-UA"
+    },
+    "rw_RW": {
+        "languageName": "Kinyarwanda",
+        "countryName": "Rwanda",
+        "languageCode": "rw",
+        "localeCode": "rw-RW"
+    },
+    "sa_IN": {
+        "languageName": "Sanskrit",
+        "countryName": "India",
+        "languageCode": "sa",
+        "localeCode": "sa-IN"
+    },
+    "sc_IT": {
+        "languageName": "Sardinian",
+        "countryName": "Italy",
+        "languageCode": "sc",
+        "localeCode": "sc-IT"
+    },
+    "sd_IN": {
+        "languageName": "Sindhi",
+        "countryName": "India",
+        "languageCode": "sd",
+        "localeCode": "sd-IN"
+    },
+    "sd_PK": {
+        "languageName": "Sindhi",
+        "countryName": "Pakistan",
+        "languageCode": "sd",
+        "localeCode": "sd-PK"
+    },
+    "se_FI": {
+        "languageName": "Northern Sami",
+        "countryName": "Finland",
+        "languageCode": "se",
+        "localeCode": "se-FI"
+    },
+    "se_NO": {
+        "languageName": "Northern Sami",
+        "countryName": "Norway",
+        "languageCode": "se",
+        "localeCode": "se-NO"
+    },
+    "se_SE": {
+        "languageName": "Northern Sami",
+        "countryName": "Sweden",
+        "languageCode": "se",
+        "localeCode": "se-SE"
+    },
+    "sg_CF": {
+        "languageName": "Sango",
+        "countryName": "Central African Republic",
+        "languageCode": "sg",
+        "localeCode": "sg-CF"
+    },
+    "sh_BA": {
+        "languageName": "Serbo-Croatian",
+        "countryName": "Bosnia & Herzegovina",
+        "languageCode": "sh",
+        "localeCode": "sh-BA"
+    },
+    "si_LK": {
+        "languageName": "Sinhala",
+        "countryName": "Sri Lanka",
+        "languageCode": "si",
+        "localeCode": "si-LK"
+    },
+    "sk_SK": {
+        "languageName": "Slovak",
+        "countryName": "Slovakia",
+        "languageCode": "sk",
+        "localeCode": "sk-SK"
+    },
+    "sl_SI": {
+        "languageName": "Slovenian",
+        "countryName": "Slovenia",
+        "languageCode": "sl",
+        "localeCode": "sl-SI"
+    },
+    "sn_ZW": {
+        "languageName": "Shona",
+        "countryName": "Zimbabwe",
+        "languageCode": "sn",
+        "localeCode": "sn-ZW"
+    },
+    "so_DJ": {
+        "languageName": "Somali",
+        "countryName": "Djibouti",
+        "languageCode": "so",
+        "localeCode": "so-DJ"
+    },
+    "so_ET": {
+        "languageName": "Somali",
+        "countryName": "Ethiopia",
+        "languageCode": "so",
+        "localeCode": "so-ET"
+    },
+    "so_KE": {
+        "languageName": "Somali",
+        "countryName": "Kenya",
+        "languageCode": "so",
+        "localeCode": "so-KE"
+    },
+    "so_SO": {
+        "languageName": "Somali",
+        "countryName": "Somalia",
+        "languageCode": "so",
+        "localeCode": "so-SO"
+    },
+    "sq_AL": {
+        "languageName": "Albanian",
+        "countryName": "Albania",
+        "languageCode": "sq",
+        "localeCode": "sq-AL"
+    },
+    "sq_MK": {
+        "languageName": "Albanian",
+        "countryName": "North Macedonia",
+        "languageCode": "sq",
+        "localeCode": "sq-MK"
+    },
+    "sr_BA": {
+        "languageName": "Serbian",
+        "countryName": "Bosnia & Herzegovina",
+        "languageCode": "sr",
+        "localeCode": "sr-BA"
+    },
+    "sr_ME": {
+        "languageName": "Serbian",
+        "countryName": "Montenegro",
+        "languageCode": "sr",
+        "localeCode": "sr-ME"
+    },
+    "sr_RS": {
+        "languageName": "Serbian",
+        "countryName": "Serbia",
+        "languageCode": "sr",
+        "localeCode": "sr-RS"
+    },
+    "st_LS": {
+        "languageName": "Southern Sotho",
+        "countryName": "Lesotho",
+        "languageCode": "st",
+        "localeCode": "st-LS"
+    },
+    "st_ZA": {
+        "languageName": "Southern Sotho",
+        "countryName": "South Africa",
+        "languageCode": "st",
+        "localeCode": "st-ZA"
+    },
+    "su_ID": {
+        "languageName": "Sundanese",
+        "countryName": "Indonesia",
+        "languageCode": "su",
+        "localeCode": "su-ID"
+    },
+    "sv_AX": {
+        "languageName": "Swedish",
+        "countryName": "Åland Islands",
+        "languageCode": "sv",
+        "localeCode": "sv-AX"
+    },
+    "sv_FI": {
+        "languageName": "Swedish",
+        "countryName": "Finland",
+        "languageCode": "sv",
+        "localeCode": "sv-FI"
+    },
+    "sv_SE": {
+        "languageName": "Swedish",
+        "countryName": "Sweden",
+        "languageCode": "sv",
+        "localeCode": "sv-SE"
+    },
+    "sw_CD": {
+        "languageName": "Swahili",
+        "countryName": "Congo - Kinshasa",
+        "languageCode": "sw",
+        "localeCode": "sw-CD"
+    },
+    "sw_KE": {
+        "languageName": "Swahili",
+        "countryName": "Kenya",
+        "languageCode": "sw",
+        "localeCode": "sw-KE"
+    },
+    "sw_TZ": {
+        "languageName": "Swahili",
+        "countryName": "Tanzania",
+        "languageCode": "sw",
+        "localeCode": "sw-TZ"
+    },
+    "sw_UG": {
+        "languageName": "Swahili",
+        "countryName": "Uganda",
+        "languageCode": "sw",
+        "localeCode": "sw-UG"
+    },
+    "ta_IN": {
+        "languageName": "Tamil",
+        "countryName": "India",
+        "languageCode": "ta",
+        "localeCode": "ta-IN"
+    },
+    "ta_LK": {
+        "languageName": "Tamil",
+        "countryName": "Sri Lanka",
+        "languageCode": "ta",
+        "localeCode": "ta-LK"
+    },
+    "ta_MY": {
+        "languageName": "Tamil",
+        "countryName": "Malaysia",
+        "languageCode": "ta",
+        "localeCode": "ta-MY"
+    },
+    "ta_SG": {
+        "languageName": "Tamil",
+        "countryName": "Singapore",
+        "languageCode": "ta",
+        "localeCode": "ta-SG"
+    },
+    "te_IN": {
+        "languageName": "Telugu",
+        "countryName": "India",
+        "languageCode": "te",
+        "localeCode": "te-IN"
+    },
+    "tg_TJ": {
+        "languageName": "Tajik",
+        "countryName": "Tajikistan",
+        "languageCode": "tg",
+        "localeCode": "tg-TJ"
+    },
+    "th_TH": {
+        "languageName": "Thai",
+        "countryName": "Thailand",
+        "languageCode": "th",
+        "localeCode": "th-TH"
+    },
+    "ti_ER": {
+        "languageName": "Tigrinya",
+        "countryName": "Eritrea",
+        "languageCode": "ti",
+        "localeCode": "ti-ER"
+    },
+    "ti_ET": {
+        "languageName": "Tigrinya",
+        "countryName": "Ethiopia",
+        "languageCode": "ti",
+        "localeCode": "ti-ET"
+    },
+    "tk_TM": {
+        "languageName": "Turkmen",
+        "countryName": "Turkmenistan",
+        "languageCode": "tk",
+        "localeCode": "tk-TM"
+    },
+    "tl_PH": {
+        "languageName": "Tagalog",
+        "countryName": "Philippines",
+        "languageCode": "tl",
+        "localeCode": "tl-PH"
+    },
+    "tn_BW": {
+        "languageName": "Tswana",
+        "countryName": "Botswana",
+        "languageCode": "tn",
+        "localeCode": "tn-BW"
+    },
+    "tn_ZA": {
+        "languageName": "Tswana",
+        "countryName": "South Africa",
+        "languageCode": "tn",
+        "localeCode": "tn-ZA"
+    },
+    "to_TO": {
+        "languageName": "Tongan",
+        "countryName": "Tonga",
+        "languageCode": "to",
+        "localeCode": "to-TO"
+    },
+    "tr_CY": {
+        "languageName": "Turkish",
+        "countryName": "Cyprus",
+        "languageCode": "tr",
+        "localeCode": "tr-CY"
+    },
+    "tr_TR": {
+        "languageName": "Turkish",
+        "countryName": "Türkiye",
+        "languageCode": "tr",
+        "localeCode": "tr-TR"
+    },
+    "tt_RU": {
+        "languageName": "Tatar",
+        "countryName": "Russia",
+        "languageCode": "tt",
+        "localeCode": "tt-RU"
+    },
+    "ug_CN": {
+        "languageName": "Uyghur",
+        "countryName": "China",
+        "languageCode": "ug",
+        "localeCode": "ug-CN"
+    },
+    "uk_UA": {
+        "languageName": "Ukrainian",
+        "countryName": "Ukraine",
+        "languageCode": "uk",
+        "localeCode": "uk-UA"
+    },
+    "ur_IN": {
+        "languageName": "Urdu",
+        "countryName": "India",
+        "languageCode": "ur",
+        "localeCode": "ur-IN"
+    },
+    "ur_PK": {
+        "languageName": "Urdu",
+        "countryName": "Pakistan",
+        "languageCode": "ur",
+        "localeCode": "ur-PK"
+    },
+    "uz_AF": {
+        "languageName": "Uzbek",
+        "countryName": "Afghanistan",
+        "languageCode": "uz",
+        "localeCode": "uz-AF"
+    },
+    "uz_UZ": {
+        "languageName": "Uzbek",
+        "countryName": "Uzbekistan",
+        "languageCode": "uz",
+        "localeCode": "uz-UZ"
+    },
+    "vi_VN": {
+        "languageName": "Vietnamese",
+        "countryName": "Vietnam",
+        "languageCode": "vi",
+        "localeCode": "vi-VN"
+    },
+    "wo_SN": {
+        "languageName": "Wolof",
+        "countryName": "Senegal",
+        "languageCode": "wo",
+        "localeCode": "wo-SN"
+    },
+    "xh_ZA": {
+        "languageName": "Xhosa",
+        "countryName": "South Africa",
+        "languageCode": "xh",
+        "localeCode": "xh-ZA"
+    },
+    "yi_UA": {
+        "languageName": "Yiddish",
+        "countryName": "Ukraine",
+        "languageCode": "yi",
+        "localeCode": "yi-UA"
+    },
+    "yo_BJ": {
+        "languageName": "Yoruba",
+        "countryName": "Benin",
+        "languageCode": "yo",
+        "localeCode": "yo-BJ"
+    },
+    "yo_NG": {
+        "languageName": "Yoruba",
+        "countryName": "Nigeria",
+        "languageCode": "yo",
+        "localeCode": "yo-NG"
+    },
+    "za_CN": {
+        "languageName": "Zhuang",
+        "countryName": "China",
+        "languageCode": "za",
+        "localeCode": "za-CN"
+    },
+    "zh_CN": {
+        "languageName": "Chinese",
+        "countryName": "China",
+        "languageCode": "zh",
+        "localeCode": "zh-CN"
+    },
+    "zh_HK": {
+        "languageName": "Chinese",
+        "countryName": "Hong Kong SAR China",
+        "languageCode": "zh",
+        "localeCode": "zh-HK"
+    },
+    "zh_MO": {
+        "languageName": "Chinese",
+        "countryName": "Macao SAR China",
+        "languageCode": "zh",
+        "localeCode": "zh-MO"
+    },
+    "zh_SG": {
+        "languageName": "Chinese",
+        "countryName": "Singapore",
+        "languageCode": "zh",
+        "localeCode": "zh-SG"
+    },
+    "zh_TW": {
+        "languageName": "Chinese",
+        "countryName": "Taiwan",
+        "languageCode": "zh",
+        "localeCode": "zh-TW"
+    },
+    "zu_ZA": {
+        "languageName": "Zulu",
+        "countryName": "South Africa",
+        "languageCode": "zu",
+        "localeCode": "zu-ZA"
+    },
+    "ar_001": {
+        "languageName": "Arabic",
+        "countryName": "world",
+        "languageCode": "ar",
+        "localeCode": "ar-001"
+    },
+    "en_001": {
+        "languageName": "English",
+        "countryName": "world",
+        "languageCode": "en",
+        "localeCode": "en-001"
+    },
+    "en_150": {
+        "languageName": "English",
+        "countryName": "Europe",
+        "languageCode": "en",
+        "localeCode": "en-150"
+    },
+    "eo_001": {
+        "languageName": "Esperanto",
+        "countryName": "world",
+        "languageCode": "eo",
+        "localeCode": "eo-001"
+    },
+    "es_419": {
+        "languageName": "Spanish",
+        "countryName": "Latin America",
+        "languageCode": "es",
+        "localeCode": "es-419"
+    },
+    "ia_001": {
+        "languageName": "Interlingua",
+        "countryName": "world",
+        "languageCode": "ia",
+        "localeCode": "ia-001"
+    },
+    "az_Cyrl": {
+        "languageName": "Azerbaijani",
+        "countryName": "Cyrillic",
+        "languageCode": "az",
+        "localeCode": "az-Cyrl"
+    },
+    "az_Latn": {
+        "languageName": "Azerbaijani",
+        "countryName": "Latin",
+        "languageCode": "az",
+        "localeCode": "az-Latn"
+    },
+    "bs_Cyrl": {
+        "languageName": "Bosnian",
+        "countryName": "Cyrillic",
+        "languageCode": "bs",
+        "localeCode": "bs-Cyrl"
+    },
+    "bs_Latn": {
+        "languageName": "Bosnian",
+        "countryName": "Latin",
+        "languageCode": "bs",
+        "localeCode": "bs-Latn"
+    },
+    "ff_Adlm": {
+        "languageName": "Fula",
+        "countryName": "Adlam",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm"
+    },
+    "ff_Latn": {
+        "languageName": "Fula",
+        "countryName": "Latin",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn"
+    },
+    "hi_Latn": {
+        "languageName": "Hindi",
+        "countryName": "Latin",
+        "languageCode": "hi",
+        "localeCode": "hi-Latn"
+    },
+    "kk_Cyrl": {
+        "languageName": "Kazakh",
+        "countryName": "Cyrillic",
+        "languageCode": "kk",
+        "localeCode": "kk-Cyrl"
+    },
+    "ks_Arab": {
+        "languageName": "Kashmiri",
+        "countryName": "Arabic",
+        "languageCode": "ks",
+        "localeCode": "ks-Arab"
+    },
+    "ks_Deva": {
+        "languageName": "Kashmiri",
+        "countryName": "Devanagari",
+        "languageCode": "ks",
+        "localeCode": "ks-Deva"
+    },
+    "pa_Arab": {
+        "languageName": "Punjabi",
+        "countryName": "Arabic",
+        "languageCode": "pa",
+        "localeCode": "pa-Arab"
+    },
+    "pa_Guru": {
+        "languageName": "Punjabi",
+        "countryName": "Gurmukhi",
+        "languageCode": "pa",
+        "localeCode": "pa-Guru"
+    },
+    "sd_Arab": {
+        "languageName": "Sindhi",
+        "countryName": "Arabic",
+        "languageCode": "sd",
+        "localeCode": "sd-Arab"
+    },
+    "sd_Deva": {
+        "languageName": "Sindhi",
+        "countryName": "Devanagari",
+        "languageCode": "sd",
+        "localeCode": "sd-Deva"
+    },
+    "sr_Cyrl": {
+        "languageName": "Serbian",
+        "countryName": "Cyrillic",
+        "languageCode": "sr",
+        "localeCode": "sr-Cyrl"
+    },
+    "sr_Latn": {
+        "languageName": "Serbian",
+        "countryName": "Latin",
+        "languageCode": "sr",
+        "localeCode": "sr-Latn"
+    },
+    "su_Latn": {
+        "languageName": "Sundanese",
+        "countryName": "Latin",
+        "languageCode": "su",
+        "localeCode": "su-Latn"
+    },
+    "uz_Arab": {
+        "languageName": "Uzbek",
+        "countryName": "Arabic",
+        "languageCode": "uz",
+        "localeCode": "uz-Arab"
+    },
+    "uz_Cyrl": {
+        "languageName": "Uzbek",
+        "countryName": "Cyrillic",
+        "languageCode": "uz",
+        "localeCode": "uz-Cyrl"
+    },
+    "uz_Latn": {
+        "languageName": "Uzbek",
+        "countryName": "Latin",
+        "languageCode": "uz",
+        "localeCode": "uz-Latn"
+    },
+    "zh_Hans": {
+        "languageName": "Chinese",
+        "countryName": "Simplified",
+        "languageCode": "zh",
+        "localeCode": "zh-Hans"
+    },
+    "zh_Hant": {
+        "languageName": "Chinese",
+        "countryName": "Traditional",
+        "languageCode": "zh",
+        "localeCode": "zh-Hant"
+    },
+    "az_Cyrl_AZ": {
+        "languageName": "Azerbaijani",
+        "countryName": "Cyrillic, Azerbaijan",
+        "languageCode": "az",
+        "localeCode": "az-Cyrl-AZ"
+    },
+    "az_Latn_AZ": {
+        "languageName": "Azerbaijani",
+        "countryName": "Latin, Azerbaijan",
+        "languageCode": "az",
+        "localeCode": "az-Latn-AZ"
+    },
+    "bs_Cyrl_BA": {
+        "languageName": "Bosnian",
+        "countryName": "Cyrillic, Bosnia & Herzegovina",
+        "languageCode": "bs",
+        "localeCode": "bs-Cyrl-BA"
+    },
+    "bs_Latn_BA": {
+        "languageName": "Bosnian",
+        "countryName": "Latin, Bosnia & Herzegovina",
+        "languageCode": "bs",
+        "localeCode": "bs-Latn-BA"
+    },
+    "ff_Adlm_BF": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Burkina Faso",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-BF"
+    },
+    "ff_Adlm_CM": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Cameroon",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-CM"
+    },
+    "ff_Adlm_GH": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Ghana",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-GH"
+    },
+    "ff_Adlm_GM": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Gambia",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-GM"
+    },
+    "ff_Adlm_GN": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Guinea",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-GN"
+    },
+    "ff_Adlm_GW": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Guinea-Bissau",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-GW"
+    },
+    "ff_Adlm_LR": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Liberia",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-LR"
+    },
+    "ff_Adlm_MR": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Mauritania",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-MR"
+    },
+    "ff_Adlm_NE": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Niger",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-NE"
+    },
+    "ff_Adlm_NG": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Nigeria",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-NG"
+    },
+    "ff_Adlm_SL": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Sierra Leone",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-SL"
+    },
+    "ff_Adlm_SN": {
+        "languageName": "Fula",
+        "countryName": "Adlam, Senegal",
+        "languageCode": "ff",
+        "localeCode": "ff-Adlm-SN"
+    },
+    "ff_Latn_BF": {
+        "languageName": "Fula",
+        "countryName": "Latin, Burkina Faso",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-BF"
+    },
+    "ff_Latn_CM": {
+        "languageName": "Fula",
+        "countryName": "Latin, Cameroon",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-CM"
+    },
+    "ff_Latn_GH": {
+        "languageName": "Fula",
+        "countryName": "Latin, Ghana",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-GH"
+    },
+    "ff_Latn_GM": {
+        "languageName": "Fula",
+        "countryName": "Latin, Gambia",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-GM"
+    },
+    "ff_Latn_GN": {
+        "languageName": "Fula",
+        "countryName": "Latin, Guinea",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-GN"
+    },
+    "ff_Latn_GW": {
+        "languageName": "Fula",
+        "countryName": "Latin, Guinea-Bissau",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-GW"
+    },
+    "ff_Latn_LR": {
+        "languageName": "Fula",
+        "countryName": "Latin, Liberia",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-LR"
+    },
+    "ff_Latn_MR": {
+        "languageName": "Fula",
+        "countryName": "Latin, Mauritania",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-MR"
+    },
+    "ff_Latn_NE": {
+        "languageName": "Fula",
+        "countryName": "Latin, Niger",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-NE"
+    },
+    "ff_Latn_NG": {
+        "languageName": "Fula",
+        "countryName": "Latin, Nigeria",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-NG"
+    },
+    "ff_Latn_SL": {
+        "languageName": "Fula",
+        "countryName": "Latin, Sierra Leone",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-SL"
+    },
+    "ff_Latn_SN": {
+        "languageName": "Fula",
+        "countryName": "Latin, Senegal",
+        "languageCode": "ff",
+        "localeCode": "ff-Latn-SN"
+    },
+    "hi_Latn_IN": {
+        "languageName": "Hindi",
+        "countryName": "Latin, India",
+        "languageCode": "hi",
+        "localeCode": "hi-Latn-IN"
+    },
+    "kk_Cyrl_KZ": {
+        "languageName": "Kazakh",
+        "countryName": "Cyrillic, Kazakhstan",
+        "languageCode": "kk",
+        "localeCode": "kk-Cyrl-KZ"
+    },
+    "ks_Arab_IN": {
+        "languageName": "Kashmiri",
+        "countryName": "Arabic, India",
+        "languageCode": "ks",
+        "localeCode": "ks-Arab-IN"
+    },
+    "ks_Deva_IN": {
+        "languageName": "Kashmiri",
+        "countryName": "Devanagari, India",
+        "languageCode": "ks",
+        "localeCode": "ks-Deva-IN"
+    },
+    "pa_Arab_PK": {
+        "languageName": "Punjabi",
+        "countryName": "Arabic, Pakistan",
+        "languageCode": "pa",
+        "localeCode": "pa-Arab-PK"
+    },
+    "pa_Guru_IN": {
+        "languageName": "Punjabi",
+        "countryName": "Gurmukhi, India",
+        "languageCode": "pa",
+        "localeCode": "pa-Guru-IN"
+    },
+    "sd_Arab_PK": {
+        "languageName": "Sindhi",
+        "countryName": "Arabic, Pakistan",
+        "languageCode": "sd",
+        "localeCode": "sd-Arab-PK"
+    },
+    "sd_Deva_IN": {
+        "languageName": "Sindhi",
+        "countryName": "Devanagari, India",
+        "languageCode": "sd",
+        "localeCode": "sd-Deva-IN"
+    },
+    "sr_Cyrl_BA": {
+        "languageName": "Serbian",
+        "countryName": "Cyrillic, Bosnia & Herzegovina",
+        "languageCode": "sr",
+        "localeCode": "sr-Cyrl-BA"
+    },
+    "sr_Cyrl_ME": {
+        "languageName": "Serbian",
+        "countryName": "Cyrillic, Montenegro",
+        "languageCode": "sr",
+        "localeCode": "sr-Cyrl-ME"
+    },
+    "sr_Cyrl_RS": {
+        "languageName": "Serbian",
+        "countryName": "Cyrillic, Serbia",
+        "languageCode": "sr",
+        "localeCode": "sr-Cyrl-RS"
+    },
+    "sr_Latn_BA": {
+        "languageName": "Serbian",
+        "countryName": "Latin, Bosnia & Herzegovina",
+        "languageCode": "sr",
+        "localeCode": "sr-Latn-BA"
+    },
+    "sr_Latn_ME": {
+        "languageName": "Serbian",
+        "countryName": "Latin, Montenegro",
+        "languageCode": "sr",
+        "localeCode": "sr-Latn-ME"
+    },
+    "sr_Latn_RS": {
+        "languageName": "Serbian",
+        "countryName": "Latin, Serbia",
+        "languageCode": "sr",
+        "localeCode": "sr-Latn-RS"
+    },
+    "su_Latn_ID": {
+        "languageName": "Sundanese",
+        "countryName": "Latin, Indonesia",
+        "languageCode": "su",
+        "localeCode": "su-Latn-ID"
+    },
+    "uz_Arab_AF": {
+        "languageName": "Uzbek",
+        "countryName": "Arabic, Afghanistan",
+        "languageCode": "uz",
+        "localeCode": "uz-Arab-AF"
+    },
+    "uz_Cyrl_UZ": {
+        "languageName": "Uzbek",
+        "countryName": "Cyrillic, Uzbekistan",
+        "languageCode": "uz",
+        "localeCode": "uz-Cyrl-UZ"
+    },
+    "uz_Latn_UZ": {
+        "languageName": "Uzbek",
+        "countryName": "Latin, Uzbekistan",
+        "languageCode": "uz",
+        "localeCode": "uz-Latn-UZ"
+    },
+    "zh_Hans_CN": {
+        "languageName": "Chinese",
+        "countryName": "Simplified, China",
+        "languageCode": "zh",
+        "localeCode": "zh-Hans-CN"
+    },
+    "zh_Hans_HK": {
+        "languageName": "Chinese",
+        "countryName": "Simplified, Hong Kong SAR China",
+        "languageCode": "zh",
+        "localeCode": "zh-Hans-HK"
+    },
+    "zh_Hans_MO": {
+        "languageName": "Chinese",
+        "countryName": "Simplified, Macao SAR China",
+        "languageCode": "zh",
+        "localeCode": "zh-Hans-MO"
+    },
+    "zh_Hans_MY": {
+        "languageName": "Chinese",
+        "countryName": "Simplified, Malaysia",
+        "languageCode": "zh",
+        "localeCode": "zh-Hans-MY"
+    },
+    "zh_Hans_SG": {
+        "languageName": "Chinese",
+        "countryName": "Simplified, Singapore",
+        "languageCode": "zh",
+        "localeCode": "zh-Hans-SG"
+    },
+    "zh_Hant_HK": {
+        "languageName": "Chinese",
+        "countryName": "Traditional, Hong Kong SAR China",
+        "languageCode": "zh",
+        "localeCode": "zh-Hant-HK"
+    },
+    "zh_Hant_MO": {
+        "languageName": "Chinese",
+        "countryName": "Traditional, Macao SAR China",
+        "languageCode": "zh",
+        "localeCode": "zh-Hant-MO"
+    },
+    "zh_Hant_MY": {
+        "languageName": "Chinese",
+        "countryName": "Traditional, Malaysia",
+        "languageCode": "zh",
+        "localeCode": "zh-Hant-MY"
+    },
+    "zh_Hant_TW": {
+        "languageName": "Chinese",
+        "countryName": "Traditional, Taiwan",
+        "languageCode": "zh",
+        "localeCode": "zh-Hant-TW"
+    }
+}
